@@ -7934,8 +7934,8 @@
    "path": "CITATION.cff",
    "kind": "authored",
    "source": "scripts/release/public/CITATION.cff",
-   "sha256": "fa22d6088d7695845f1e8bf68939f2ea6f57febbda7066ae544891ce45218663",
-   "blob": "682ae45e84e3f1774620a92cb1cfe5b24a008566",
+   "sha256": "f216aba533404c27abc689c29b07cf05dc994f0b866ede568d4a6ccb2069d6f4",
+   "blob": "be51c3db2791d620b5a2f883a6f95cc2198fd933",
    "licence": "MIT"
   },
   {
@@ -7974,8 +7974,8 @@
    "path": "README.md",
    "kind": "authored",
    "source": "scripts/release/public/README.md.tmpl",
-   "sha256": "07adc2148cec810d9c140d53a493e0900512b749f4305f3ddabd6b68f6483394",
-   "blob": "c740fb58013089863dbbf18f1351cb0311dbb95f",
+   "sha256": "13db2833707c1dc619068c25bf42139476c1f061f5acb99a9bcbafd3c0dade2e",
+   "blob": "be9ce0b6ff0b08f748134bbf34cd79dd42ada2f7",
    "licence": "CC-BY-4.0"
   },
   {
