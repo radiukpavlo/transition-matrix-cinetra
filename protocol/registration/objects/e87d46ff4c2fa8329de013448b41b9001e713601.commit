@@ -1,0 +1,6 @@
+tree c7b5ce246270280ed7079a995c464265688da41a
+parent 927406fc2c76634496998307c0a2c427c7abbf2a
+author Pavlo Radiuk <radiukpavlo@gmail.com> 1796679702 +0200
+committer Pavlo Radiuk <radiukpavlo@gmail.com> 1796679702 +0200
+
+protocol: path wording in the v6.0.7 lane configuration (layout check)

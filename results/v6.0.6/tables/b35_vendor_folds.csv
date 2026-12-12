@@ -1,0 +1,5 @@
+held_out_vendor,vendor_name,n_train_rows,n_test_rows,n_test_clusters,status,reason
+A,Siemens,225,94,94,EVALUATED,
+B,Philips,194,125,125,EVALUATED,
+C,GE,269,50,49,EVALUATED,
+D,Canon,269,50,50,EVALUATED,

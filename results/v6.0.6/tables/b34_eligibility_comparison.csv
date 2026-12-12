@@ -1,0 +1,10 @@
+concept,registered_eligible,oof_consequent_eligible,observed_fraction,n_distinct,fit_sd,reference_availability_pass,variability_pass,oof_relative_improvement,folds_improved,reconstruction_pass,n_cuts,min_cut_recurrence,stability_pass,no_tautology_pass,eligible,ineligibility
+lv_edv_ml,False,False,1.0,98,75.00645298021863,True,True,0.44782487977576835,5,True,2,0.48,False,True,False,INELIGIBLE_UNSTABLE_CUT
+lv_esv_ml,True,True,1.0,98,79.46945241077813,True,True,0.5876595395855524,5,True,2,0.696,True,True,True,
+lv_ef_percent,False,False,1.0,98,20.001161737559606,True,True,0.7863640935251699,5,True,2,0.536,False,True,False,INELIGIBLE_UNSTABLE_CUT
+rv_edv_ml,False,False,1.0,98,55.479377568529486,True,True,0.31649468018028193,5,True,2,0.562,False,True,False,INELIGIBLE_UNSTABLE_CUT
+rv_esv_ml,False,False,1.0,98,52.960426448830695,True,True,0.5837135260331829,5,True,2,0.316,False,True,False,INELIGIBLE_UNSTABLE_CUT
+rv_ef_percent,True,False,1.0,98,17.943631363037674,True,True,0.6349161619929459,5,True,2,0.366,False,True,False,INELIGIBLE_UNSTABLE_CUT
+lv_myocardial_mass_ed_g,True,False,1.0,98,51.49894764005237,True,True,0.3886458733023883,5,True,2,0.586,False,True,False,INELIGIBLE_UNSTABLE_CUT
+global_wall_thickness_ed_mm,False,False,1.0,98,2.075688626773147,True,True,0.5999113323773028,5,True,2,0.304,False,True,False,INELIGIBLE_UNSTABLE_CUT
+global_wall_thickening_percent,False,False,1.0,98,21.838408339370243,True,True,0.6342776550607567,5,True,2,0.3,False,True,False,INELIGIBLE_UNSTABLE_CUT

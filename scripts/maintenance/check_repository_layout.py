@@ -55,6 +55,7 @@ REQUIRED_DIRECTORIES = (
     "manuscript/article/tables/v602",
     "manuscript/article/tables/v603",
     "manuscript/article/tables/v604",
+    "manuscript/article/tables/v606",
     "manuscript/archive/xai_cri_v5",
     "manuscript/knowledge_base",
     "manuscript/scripts",
@@ -195,6 +196,10 @@ def _allowlisted_path(path: Path) -> bool:
         or text.startswith("manuscript/article/tables/v603/")
         # Revision-4 evidence pack of the third post-freeze run (protocol-v6.0.4).
         or text.startswith("manuscript/article/tables/v604/")
+        # Revision-6 evidence pack of the post-freeze block B32-B37 (protocol-v6.0.6).
+        or text.startswith("manuscript/article/tables/v606/")
+        # Revision-6 evidence pack of the post-freeze block B38 (protocol-v6.0.7); the folder appears with its export.
+        or text.startswith("manuscript/article/tables/v607/")
         or text.startswith("manuscript/reports/")
         or text.startswith("legacy/")
         or text.startswith("clinical_validation/")

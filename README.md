@@ -225,7 +225,7 @@ hash in `uv.lock`, IEEE FP32 with TF32 disabled on GPUs, and fixed seeds through
 src/tmmri/                 the pipeline package and its CLI (python -m tmmri.cli), as registered
 tests/                     the test suite (tests that need data or a GPU skip themselves)
 configs/, registry/        the frozen configuration, semantic registry, reason codes and dataset manifests
-SPECIFICATION.md           the protocol CMR-TRANS-AUDIT 6.0.5 (public edition)
+SPECIFICATION.md           the protocol CMR-TRANS-AUDIT 6.0.7 (public edition)
 protocol/                  the amendment log and the registration proof (signed tags, signing keys, git objects)
 results/v6.0.1/            aggregate results of the frozen run, with its stage records and release manifest
 bundles/v6.0.1/            the frozen objects fitted on the ACDC development set
@@ -233,8 +233,11 @@ results/v6.0.2/tables/     evidence pack of the post-freeze block of protocol 6.
 figures/v6.0.2/            evidence pack of the post-freeze block of protocol 6.0.2 (figures; exploratory, post hoc)
 results/v6.0.3/tables/     evidence pack of the post-freeze block of protocol 6.0.3 (tables; exploratory, post hoc)
 results/v6.0.4/tables/     evidence pack of the post-freeze block of protocol 6.0.4 (tables; exploratory, post hoc)
+results/v6.0.6/tables/     evidence pack of the post-freeze block of protocol 6.0.6 (tables; exploratory, post hoc)
+results/v6.0.7/tables/     evidence pack of the post-freeze block of protocol 6.0.7 (tables; exploratory, post hoc)
 figures/                   the figures of the article and its supplement (PNG and PDF)
-docs/                      the reproduction guide, the results-freeze record, the neural protocol and ADRs
+docs/                      the reproduction guide, the results-freeze record, the records of the post-freeze
+                           blocks of 6.0.6 and 6.0.7, the neural protocol and ADRs
 tools/                     verify_registration.py, verify_data.py, compare_results.py
 Dockerfile, compose.yaml   the execution environment (CPU and GPU services)
 EXPORT_MANIFEST.json       every file of this release: origin, SHA-256, git blob id and licence
@@ -279,7 +282,7 @@ version, [10.5281/zenodo.23269592](https://doi.org/10.5281/zenodo.23269592) to v
   author    = {Radiuk, Pavlo and Barmak, Oleksander and Klymenko, Liliana and Krak, Iurii},
   title     = {{CINETRA}: A Multi-Vendor Audit of Semantic Concept Transfer in Cardiac MRI ({code, protocol and frozen results})},
   year      = {2026},
-  version   = {v1.1.0},
+  version   = {v1.2.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.23269591},
   url       = {https://github.com/radiukpavlo/transition-matrix-cinetra}

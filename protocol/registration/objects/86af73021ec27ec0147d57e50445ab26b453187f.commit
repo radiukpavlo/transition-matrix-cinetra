@@ -1,0 +1,8 @@
+tree 88a48454606cd60fc40159b5fab9a8cc791214fd
+parent eefed3cb1ba6e5341bff9a8f3f1aaa6902df9605
+author Pavlo Radiuk <radiukpavlo@gmail.com> 1796670027 +0200
+committer Pavlo Radiuk <radiukpavlo@gmail.com> 1796670027 +0200
+
+protocol: draft the amendment protocol-v6.0.6 with block B32-B37 (pending signature)
+
+Fourth post-freeze exploratory block for the round-1 reviewer reports: ACDC criteria proxy (B32), refit variability of rho (B33), rules with out-of-fold decisions as consequent (B34), leave-one-vendor-out inside M&Ms-1 (B35, declared deviation from D37 as D55), planted-rule positive control (B36), uncertainty AUROC by stratum (B37). SPECIFICATION 6.0.6 with D54 to D59 and Section 13.10, the config, the lane with its tag lock, tests on synthetic data and the evidence-pack export. Nothing has run on cohort data; the block binds only when the owner signs the tag on this commit.

@@ -1,7 +1,7 @@
 # Public editions and hash-only files
 
 The release publishes most registered files byte for byte (their git blob ids equal those of the registered commit
-`e9d6ccdf8bef8deb9deabf72613abd025691c1df`, tag `protocol-v6.0.5`). The files below are the exceptions.
+`e87d46ff4c2fa8329de013448b41b9001e713601`, tag `protocol-v6.0.7`). The files below are the exceptions.
 
 ## Public editions
 
@@ -13,8 +13,8 @@ check it with `git hash-object`.
 
 | File | Registered blob | Replaced |
 |---|---|---|
-| `SPECIFICATION.md` | `0cd698578fa17d130f4ab0de0c04e362e2ad3552` | local paths (9); storage locations (2) |
-| `protocol/amendments.md` | `93f779d32f20a987e0c462488025e31a7f2e4d28` | local paths (5); payment remarks (2); storage locations (5); workspace names (1) |
+| `SPECIFICATION.md` | `7e2ebc5ab834f5e5e845b2b13d6e38b847314b83` | local paths (9); storage locations (2) |
+| `protocol/amendments.md` | `3a559fcca1b3f36cc0a4d66ed2724c6667d814f0` | local paths (5); payment remarks (2); storage locations (5); workspace names (1) |
 | `protocol/neural_encoder_v6.0.1.design.json` | `2dc485bbc67afc39a61c3d5c3730d5d067a300b8` | storage locations (1); workspace names (1) |
 | `configs/cohorts.yaml` | `8a2920739495acd9067aafee6fcc04fee4a84435` | local paths (1) |
 | `configs/f9_cnn.yaml` | `c575500d8062946e1eb6ac344631d381dac9fc16` | payment remarks (1); workspace names (2) |
@@ -22,7 +22,7 @@ check it with `git hash-object`.
 | `configs/source_bindings/mms.json` | `f87aa67c4370663d691ead68e98d9011c2710116` | local paths (1) |
 | `configs/source_bindings/mms2.json` | `bd53d8672a66dab9c5541bd47d3e7432ac43bd4e` | local paths (2); storage locations (1) |
 | `registry/sources/mms2.yaml` | `70e7b7196c0fd37592d831519212d686eb8eddf3` | local paths (2); storage locations (1) |
-| `configs/README.md` | `1f38164912bc579b0b15e0c2f400a79a23f8258e` | links to unreleased documents (4) |
+| `configs/README.md` | `f6c3a9fbb6c5968361ef546b7b3ae445a7aa326a` | links to unreleased documents (4) |
 | `data/README.md` | `e6b1ad56cf18579bdbf07e15ffff337def281002` | links to unreleased documents (3) |
 | `artifacts/README.md` | `7236d3785b326cc95ae72c304558922116b10246` | links to unreleased documents (2) |
 | `scripts/cloud/README.md` | `8fd2878ac4cd37d75bb901503c577d8ef0fff6cb` | links to unreleased documents (1); workspace names (1) |
@@ -43,6 +43,8 @@ from the authors' development repository, with the same kinds of replacement.
 | `docs/adr/0002-v6-protocol-decisions.md` | notice line only |
 | `docs/adr/0003-docker-desktop-linux-container-runtime.md` | links to unreleased documents (1); local paths (3) |
 | `docs/public_release_supplement.md` | notice line only |
+| `docs/V606_EXPLORATORY_RECORD_2026-12-07.md` | local paths (1) |
+| `docs/V607_EXPLORATORY_RECORD_2026-12-08.md` | local paths (1) |
 
 ## Evidence packs
 
@@ -61,6 +63,10 @@ README line carries the digest of the public edition. The table gives the SHA-25
 | `results/v6.0.3/tables/SHA256SUMS` | `db094aad4e925e98b01bfac608cfc5673f36321ae5a9dc750807cb94712fe336` | digest of the README edition (1) |
 | `results/v6.0.4/tables/README.md` | `59e9061fb0334efb4b8b24e4210998da6a63bd84ff8e562d1404083e023a4777` | links pointed at their place in this release (2); links to unreleased documents (3) |
 | `results/v6.0.4/tables/SHA256SUMS` | `e623eedacd75cdd591b99f0eb411a136b108b530528a292cc40a64474a0aa495` | digest of the README edition (1) |
+| `results/v6.0.6/tables/README.md` | `f1850fb92dc77e918e8ac53adb81d7fdd7615b2606a19b8c08f909e8d2573213` | links pointed at their place in this release (3); links to unreleased documents (3) |
+| `results/v6.0.6/tables/SHA256SUMS` | `294e020bb731a5d56cc0cc462d5aa6d88d9b7f45b5fb533d7a1c855e989fe628` | digest of the README edition (1) |
+| `results/v6.0.7/tables/README.md` | `e3794af2e4d8d998711c02e39eda53a8e1b5bfa847ba9034adf7b9667b343034` | links pointed at their place in this release (4); links to unreleased documents (3) |
+| `results/v6.0.7/tables/SHA256SUMS` | `dd25b88cf6b598641d8c55f74de376ad0717bc27f68518e2e149f50ae5842296` | digest of the README edition (1) |
 
 ## Hash-only files
 

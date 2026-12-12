@@ -1,0 +1,9 @@
+partition,source,n_cases,n_DCM|MINF,n_HCM,n_ARV,n_NOR,n_not_classifiable,n_missing
+acdc_dev_oof,rule_measured,98,36,3,19,40,0,0
+acdc_dev_oof,rule_reconstructed,98,35,3,17,43,0,0
+acdc_dev_oof,d_model,98,38,19,18,23,0,0
+acdc_dev_oof,dataset_label,98,39,20,20,19,0,0
+acdc_test,rule_measured,50,18,1,10,21,0,0
+acdc_test,rule_reconstructed,50,18,1,10,21,0,0
+acdc_test,d_model,50,21,8,10,11,0,0
+acdc_test,dataset_label,50,20,10,10,10,0,0

@@ -1,0 +1,226 @@
+{
+  "schema": "tmmri.v607_evidence_pack/1",
+  "label": "EXPLORATORY_POST_HOC",
+  "run_id": "v6-postfreeze-20261208-1150",
+  "source_run_id": "v6-replication-20261003-1241",
+  "block_run_id": "v6-postfreeze-20261207-2231",
+  "source_run": {
+    "files_sha256": "3a7bc171dbe3f4584da514e6a50454d01468fd8b3f8c57ebf876f51c6cb3c036",
+    "frozen_bundle_sha256": "272ec25c2b15ea290b80794654d32b97b5a88ba06d585b4706af4e14e4b563a1",
+    "release_manifest_sha256": "9260dd64b8cf1738e8c7b6cc7304053f930c27ae874903aa25e5158ea78afb4d",
+    "run_id": "v6-replication-20261003-1241"
+  },
+  "protocol_tag": "protocol-v6.0.7",
+  "protocol_tag_state": "protocol_frozen",
+  "specification_version": "6.0.7",
+  "analyses": {
+    "B38": {
+      "title": "what drives the leave-one-vendor-out folds of B35",
+      "label": "EXPLORATORY_POST_HOC",
+      "protocol_tag": "protocol-v6.0.7",
+      "protocol_tag_state": "protocol_frozen",
+      "specification_version": "6.0.7",
+      "code_commit": "e87d46ff4c2fa8329de013448b41b9001e713601",
+      "code_dirty": false,
+      "code_sha256": "3a5fb372edebedc8fbb2b122ba1ddeabec69fc344b1d721675aeba3694c3673c",
+      "confirmatory": false,
+      "role": "exploratory_post_hoc",
+      "repeat": false,
+      "working_tree_equal_to_tag": true
+    }
+  },
+  "registered_not_run": [],
+  "written": "2026-12-08",
+  "script": "manuscript/scripts/export_v607_evidence_pack.py",
+  "licence": "aggregates only; no case identifiers",
+  "checks": {
+    "provenance_names_expected_runs_and_tag": true,
+    "lane_config_and_src_equal_to_tag": true
+  },
+  "identifier_scan": {
+    "identifiers_checked": 1358,
+    "files_checked": 11,
+    "matches": 0,
+    "identifier_columns": 0,
+    "rule": "whole token (not preceded or followed by a letter, digit or underscore), case-insensitive; CSV headers must not contain sample_id, case_id, patient_id, subject_id, cluster_id or anchors",
+    "sources": [
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/cohort_ACDC.parquet",
+        "sha256": "c68caf8b8e6fd3918f35696008b61c3a6d816dbb86177a047007748a46be9f98",
+        "columns": [
+          "sample_id",
+          "case_id",
+          "patient_id",
+          "cluster_id",
+          "duplicate_pair_id"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/cohort_MMS.parquet",
+        "sha256": "58af6d2b158ed04efdaaebd93f153ccbd47e8eb1f52caeeece685acfb883a42e",
+        "columns": [
+          "sample_id",
+          "case_id",
+          "patient_id",
+          "duplicate_of",
+          "cluster_id",
+          "duplicate_pair_id"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/cohort_MMS2.parquet",
+        "sha256": "f12758a340a090d8623e4dd838d75a6b248b1e505c17e36de51fd7e9474656ed",
+        "columns": [
+          "sample_id",
+          "case_id",
+          "patient_id",
+          "duplicate_of"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/inner_folds.parquet",
+        "sha256": "7dc447fdce15486c6ac905d9f5840eb39d9524570ba01b35f06bc3b63b00e8ee",
+        "columns": [
+          "sample_id",
+          "patient_id"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/split_manifest.parquet",
+        "sha256": "4a1a9694111b394aca3d30a88afd49627eaa00cde3844cc769a11120ced857bf",
+        "columns": [
+          "sample_id",
+          "case_id",
+          "patient_id",
+          "cluster_id",
+          "duplicate_pair_id"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/split_manifest_MMS2.parquet",
+        "sha256": "c6623243b8e51cf696348007a821a456db32405f7a5e53fc911220880c041f75",
+        "columns": [
+          "sample_id",
+          "case_id",
+          "patient_id",
+          "cluster_id",
+          "duplicate_pair_id"
+        ]
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/cohort_validation.json",
+        "sha256": "93ab8bc44e8144ef79a0bbb7e3f4bb49c9241e33c6099492f358aa22bfd2385c",
+        "columns": "values under identifier keys"
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/cohort_validation_MMS2.json",
+        "sha256": "fe2b24afb1fd1c9fc74781d93d4e10e852e33e68dc6b1a32f62664cd4b05d2c0",
+        "columns": "values under identifier keys"
+      },
+      {
+        "run": "v6-replication-20261003-1241",
+        "path": "contracts/mms2_duplicates.json",
+        "sha256": "8e695586458ff6dc039a6d3d44fec9302f0fff5c4774e0228f1270f4b21af21d",
+        "columns": "values under identifier keys"
+      }
+    ]
+  },
+  "files": {
+    "b38_reproduction_table.csv": {
+      "rows": 532,
+      "sources": [
+        {
+          "path": "postfreeze/B38/reproduction_table.parquet",
+          "sha256": "f134441e5d0542bbd621cbc5776e3eb004693d4ca859584efefc4b22b22a99ae"
+        }
+      ],
+      "sha256": "b0fc54cfc336c83ff8dde59043aff8345ce3d8bf0d8e262ad57ce2c5ad09f372"
+    },
+    "b38_error_concentration.csv": {
+      "rows": 120,
+      "sources": [
+        {
+          "path": "postfreeze/B38/error_concentration.parquet",
+          "sha256": "7a8f6cfece4761df9d559cbc2be5dbf4756366d51718b850c95bd834b9bdc2e6"
+        }
+      ],
+      "sha256": "4ab9d5cca281bb5b3bf5efcf09c7bcc921b72af143f5a7e21685942f688c8869"
+    },
+    "b38_out_of_range_counts.csv": {
+      "rows": 96,
+      "sources": [
+        {
+          "path": "postfreeze/B38/out_of_range_counts.parquet",
+          "sha256": "b79ca5e7252e3ddc4d546c22a4403702665f3a6833d9f2ce9344994e236dc788"
+        }
+      ],
+      "sha256": "4d583b160992e1d2608b6d96856d5aa332652dac9a877d5caf0f8511d40598d4"
+    },
+    "b38_clipped_rho_table.csv": {
+      "rows": 108,
+      "sources": [
+        {
+          "path": "postfreeze/B38/clipped_rho_table.parquet",
+          "sha256": "b3bc76f2986a40ad8f0b96cf42d440d0e8b76c12cb54e38fbb216656cb15d4ab"
+        }
+      ],
+      "sha256": "16bb11f7aa89393250bab4937327bda06de1a407798043cc1875c4ac99044b74"
+    },
+    "b38_extrapolation_summary.csv": {
+      "rows": 8,
+      "sources": [
+        {
+          "path": "postfreeze/B38/extrapolation_summary.parquet",
+          "sha256": "6aa5617cd4158d27a508f4fce117fd26fc30690449394c32ba5e7267df7177ce"
+        }
+      ],
+      "sha256": "6d9df9388e31186ed19b9070bc22b92afc317f340c7be4bf92803b055e723754"
+    },
+    "b38_extrapolation_inputs.csv": {
+      "rows": 26,
+      "sources": [
+        {
+          "path": "postfreeze/B38/extrapolation_inputs.parquet",
+          "sha256": "fc09b28b2f9de1c689ee1036ba18c9372a38e2de5a7008bd9fa8993f71c34cfe"
+        }
+      ],
+      "sha256": "33fae4666e48447db5b4ddcc7fdf2e4eca84a129de3257b1e14fa40669b6baea"
+    },
+    "b38_geometry_by_vendor.csv": {
+      "rows": 15,
+      "sources": [
+        {
+          "path": "postfreeze/B38/geometry_by_vendor.parquet",
+          "sha256": "722d248cd1a621629b1de58559834137bdd78298e5a139401495a3783cd9966d"
+        }
+      ],
+      "sha256": "fa6ebb924f959decab1357073f3707bc5eacfa3dbc3861a3e46648a64d572f08"
+    },
+    "summaries.json": {
+      "sources": [
+        {
+          "path": "postfreeze/B38/summary.json",
+          "sha256": "8ece2556a7530630938dcd4708e7a21c3a708b7676051ab4da3c74e08e1d5d2a"
+        }
+      ],
+      "dropped_summary_keys": {
+        "B38": [
+          "rows"
+        ]
+      },
+      "sha256": "de68652ebecfdaaebb43e4fa9d51eb57634882c6446559858285ad024269ddc6"
+    },
+    "README.md": {
+      "sources": [],
+      "sha256": "e3794af2e4d8d998711c02e39eda53a8e1b5bfa847ba9034adf7b9667b343034"
+    }
+  }
+}

@@ -94,8 +94,10 @@ git tag -s protocol-v6.0.1 -m "local tag for a reproduction of CMR-TRANS-AUDIT 6
 
 The post-freeze exploratory blocks (`run-postfreeze`) have the same kind of lock: each block runs only when the
 signed tag of its amendment, `protocol-v<specification_version>` of its configuration (`protocol-v6.0.2` for
-`configs/exploratory_postfreeze.yaml`, `protocol-v6.0.3` for `configs/exploratory_postfreeze_v603.yaml` and
-`protocol-v6.0.4` for `configs/exploratory_postfreeze_v604.yaml`), is contained in HEAD. To re-run a block, sign that tag locally as well.
+`configs/exploratory_postfreeze.yaml`, `protocol-v6.0.3` for `configs/exploratory_postfreeze_v603.yaml`,
+`protocol-v6.0.4` for `configs/exploratory_postfreeze_v604.yaml`, `protocol-v6.0.6` for
+`configs/exploratory_postfreeze_v606.yaml` and `protocol-v6.0.7` for `configs/exploratory_postfreeze_v607.yaml`), is
+contained in HEAD. To re-run a block, sign that tag locally as well.
 
 The registered tags themselves are checked in step 2. Do not push your local tags.
 

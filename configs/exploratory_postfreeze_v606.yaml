@@ -1,0 +1,176 @@
+# Fourth post-freeze exploratory block B32-B37 (protocol-v6.0.6 amendment; SPECIFICATION.md 6.0.6, Sections 0.8 and
+# 13.10; protocol/amendments.md, row of 6 December 2026). Owner decisions of 6 December 2026 on the round-1 reviewer
+# reports of BDCC-4651236 (manuscript/reports/paper1/peer_review_round1/reviewer_reports_numbered.md): A (R2.3), B
+# (R2.5), C (R2.6), D (R2.8), E (R3.3) and G (R3.6a) adopted; F (R3.5, an automatic-segmentation arm) declined, so
+# RD-64 stands and nothing is implemented for it.
+# Declared post hoc: every partition except mms2_sealed was unblinded, and the B10-B31 results of
+# v6-postfreeze-20261028-0201, v6-postfreeze-20261028-2135 and v6-postfreeze-20261029-1008 and the reviewer reports had
+# been seen, when this file was written. Every output and provenance record is labelled EXPLORATORY_POST_HOC; no
+# analysis has a reading. Effect sizes with descriptive intervals only: no p-values, no significance language.
+# Separate lane file on purpose: exploratory_postfreeze.yaml (B10-B22), exploratory_postfreeze_v603.yaml (B23-B27),
+# exploratory_postfreeze_v604.yaml (B28-B31), exploratory.yaml (B1-B9) and every file hashed by the frozen run stay
+# unchanged. Code: src/tmmri/experiments/postfreeze/ (added before the tag). CLI: run-postfreeze --analysis B<k> (B32-B37
+# read this file). Nothing in this block runs on cohort data before the owner signs protocol-v6.0.6 on the commit that
+# holds this file and the code.
+# The B32 criteria and the D57 cut-off rule were confirmed by the owner on 6 December 2026 (protocol/amendments.md, row of
+# 6 December 2026; SPECIFICATION.md D56 and D57).
+specification_version: "6.0.6"
+label: EXPLORATORY_POST_HOC
+
+source_runs:                                    # read-only; never written, never re-evaluated
+  frozen:
+    run_id: v6-replication-20261003-1241
+    root: artifacts/v6-replication-20261003-1241
+  postfreeze_v602:
+    run_id: v6-postfreeze-20261028-0201
+    root: artifacts/v6-postfreeze-20261028-0201
+    used_by: "B37 (the recorded B17 development thresholds and the unstratified uncertainty AUROC, reproduced before any stratum is computed)"
+  input_check: "every file read from a source run is verified against the SHA-256 recorded in its stage record, provenance record or release_manifest.json; the staging manifests against the inputs recorded by build-semantics:<DS>; any mismatch refuses the analysis"
+output:
+  run_id_template: v6-postfreeze-{YYYYMMDD}-{HHMM}   # a new run root; nothing is written into any source run
+  per_analysis_dir: postfreeze/{B#}
+  repeat_policy: "a repeat needs a new run id and is reported as a repeat, never as a replacement (as D26)"
+  run_order: [B37, B32, B35, B34, B33, B36]     # D57: the cut-off removes the last ones first (longest last)
+
+policy:
+  fit_partition: "acdc_dev (B33 refits, B34 and B36 rule layers); mms_external for B35 only (D55)"
+  evaluated_partitions: [acdc_test, mms_external, mms2_external]
+  development_reference: acdc_dev_oof           # B32 reports it beside acdc_test
+  never: [mms2_sealed, mms_refit_eval]
+  no_tuning: "no threshold, stratum, grid value or selection uses an evaluated partition; every setting is fixed here (D56, D58) or inherited from the frozen configuration"
+  freeze_before_evaluation: "the B35 fold transitions and nulls and the B34 rule layer are written and hashed (FROZEN.json) in the new run root before any held-out row, ledger or comparison is computed, and read back from the hashed files; each B33 refit is evaluated once, in the replicate that fits it; the B36 scenario fits read no evaluated partition and are scored as fitted"
+  locks: "mms2_external only through the M&Ms-2 lock of protocol-v6.0.1 and its passed validate-cohort record"
+  qc: "rows and cells follow the source runs: critical-QC rows excluded; only OBSERVED cells of B are scored; cells without a reconstructed value are counted, not scored; no value is imputed"
+  reconstructions: "the recorded frozen-bundle reconstructions (raw, original units); acdc_dev_oof uses the recorded nested out-of-fold reconstructions"
+  identifiers: "no case or subject identifier leaves the new run root"
+  compute: "local CPU only; no network fit and no cloud processing; CPE-1 and CSE-1 unchanged"
+  reporting: "D57: every analysis is reported whatever its result; one not finished and checked by the cut-off is reported as registered, not run"
+  cut_off: "D57, owner-confirmed 2026-12-06: 23:59 (UTC+2) on the seventh day after the tagger date of the signed tag protocol-v6.0.6; it becomes a fixed moment once the tag exists. The lane resolves it from the tag (cut_off_rule), refuses to start an analysis after it, and records the resolved moment and whether the provenance record was written before it"
+  cut_off_rule: {tag: protocol-v6.0.6, days_after_tagger_date: 7, time: "23:59", utc_offset: "+02:00"}   # the tagger date is read in UTC+2
+
+statistics:
+  bootstrap: {replicates: 2000, seed: 20260928, level: 0.95, unit: cluster_id, interval: percentile, paired: true}
+  proportions: wilson                           # with numerator and denominator
+  kappa: unweighted                             # Cohen's kappa
+  min_cases_per_stratum: 20                     # below: point estimates with NE intervals (STRATUM_BELOW_MIN_CASES)
+  primary_targets: [lv_edv_ml, lv_esv_ml, lv_ef_percent, rv_edv_ml, rv_esv_ml, rv_ef_percent, lv_myocardial_mass_ed_g]
+  ef_targets: [lv_ef_percent, rv_ef_percent]
+  volume_targets: [lv_edv_ml, lv_esv_ml, rv_edv_ml, rv_esv_ml, lv_myocardial_mass_ed_g]
+  normalized_mae: "MAE divided by the acdc_dev fit-row SD s_j of the target (as nMAE of the source run); s_j cancels in rho_j"
+  b33_refit_bootstrap:                          # D58
+    replicates: 2000
+    seed: 20261206
+    development_draw: "replicate r draws the clusters (cluster_id) of the acdc_dev fit rows with replacement, as many as there are, with numpy default_rng(SeedSequence(seed).spawn(replicates)[r]); a drawn cluster brings all its rows, which keep their recorded outer fold"
+    evaluation_draw: "replicate r of partition p draws the clusters of p with replacement with default_rng(SeedSequence(seed, spawn_key=(k,)).spawn(replicates)[r]), k = 1, 2, 3 for acdc_test, mms_external, mms2_external; each patient weighed once"
+    refit: "fit_transition_v6 on the drawn rows with the frozen configs/transition.yaml: typed transforms, winsorization and standardization fitted on them, lambda per target by cross-validation over their recorded outer folds (the procedure of the frozen final transition); raw predictions in original units"
+    null: "the mean per target of the drawn rows (the development-mean null refitted with the transition); s_j fixed at the acdc_dev fit-row SD"
+  b35_leave_one_vendor_out:                     # D55, D58
+    group: vendor                               # contracts/cohort_MMS.parquet
+    inner_fold_salt: "protocol-v6.0.6/B35"
+    inner_folds: 5
+    inner_fold_rule: "per fold, the clusters of the training vendors' rows sorted by the SHA-256 hex digest of salt + cluster_id (UTF-8; ties by cluster_id) and assigned to inner folds 1-5 round robin in that order; lambda per target by cross-validation over these folds"
+    null: "per fold, the mean per target of the training vendors' rows; s_j their SD (ddof 1)"
+    min_clusters: 20                            # a held-out vendor with fewer clusters is not reported (counts only)
+
+estimators:                                     # every estimator fitted by this block (the lane's registry)
+  - {id: ridge_typed_formal57_refit_bootstrap, analysis: B33, fit: "acdc_dev, 2,000 cluster-bootstrap draws"}
+  - {id: rulebook_oof_consequent_d_model, analysis: B34, fit: acdc_dev}
+  - {id: ridge_typed_formal57_lovo, analysis: B35, fit: "mms_external, the training vendors of each fold (D55)"}
+  - {id: ridge_typed_formal57_plus_geometry3_lovo, analysis: B35, fit: "mms_external, the training vendors of each fold (D55)"}
+  - {id: rulebook_planted_control, analysis: B36, fit: acdc_dev}
+
+analyses:
+  B32:
+    title: a proxy of the published ACDC diagnostic criteria on measured and reconstructed concepts
+    answers: "owner decision A of 2026-12-06 (R2.3)"
+    method: "the proxy below applied to measured B and to the recorded reconstruction of each case; per partition the class counts, the cross-tabulations and, for rule(B) against rule(B-hat), each of them against d_model and against the dataset label, and d_model against the label, the proportion in the same class (Wilson) and Cohen's kappa (cluster bootstrap) on the merged four-class scale"
+    classes: ["DCM|MINF", HCM, ARV, NOR]         # order of application: the first class whose criteria hold; NOR is the remainder
+    class_map: {DCM: "DCM|MINF", MINF: "DCM|MINF", HCM: HCM, RV: ARV, NOR: NOR}   # dataset labels and d_model decisions on the proxy scale
+    merged_classes: "B holds no regional wall motion or scar, so the proxy cannot separate MINF from DCM: both are one class DCM|MINF, and every comparison (rule, d_model, dataset label) is scored on the merged four-class scale; a DCM or MINF case in class DCM|MINF counts as agreement"
+    indexing: "an indexed concept is the volume or mass divided by the measured bsa_m2 of the same case; for B-hat the reconstructed volume or mass is divided by the measured BSA (BSA is not an image quantity)"
+    indexed: {rv_edv_indexed_ml_m2: rv_edv_ml, lv_myocardial_mass_indexed_ed_g_m2: lv_myocardial_mass_ed_g}
+    missing: "three-valued: a criterion with a missing input is unknown; a class with all criteria true (all) or one true (any) is assigned; a class that is neither assigned nor excluded makes the case not classifiable; not-classifiable cases are counted, not scored"
+    sources:
+      organisers: ["https://www.creatis.insa-lyon.fr/Challenge/acdc/databases.html", "https://www.creatis.insa-lyon.fr/Challenge/acdc/databasesClassification.html"]
+      read: "2026-12-06"
+      article: "Bernard et al. 2018, the ACDC dataset article (in the manuscript references)"
+      published: "MINF: LVEF < 40 % with several myocardial segments with abnormal contraction; DCM: LV diastolic volume > 100 mL/m2 and LVEF < 40 %; HCM: LV mass > 110 g/m2, several segments thicker than 15 mm in diastole, and LVEF > 55 %; abnormal RV: RV cavity volume > 110 mL/m2 or RVEF < 40 %"
+    confirmed: "the criteria below were confirmed by the owner on 2026-12-06 (D56)"
+    criteria:
+      "DCM|MINF":
+        all:
+          - {concept: lv_ef_percent, op: "<", value: 40, source: "ACDC organisers (read 2026-12-06): MINF and DCM each require LVEF < 40 %; SPECIFICATION.md Section 4.6. Owner-confirmed 2026-12-06: LVEF alone, without the DCM LV volume criterion, because the organisers separate MINF from DCM by wall motion, which B does not hold"}
+      HCM:
+        all:
+          - {concept: lv_myocardial_mass_indexed_ed_g_m2, op: ">", value: 110, source: "ACDC organisers (read 2026-12-06): LV mass > 110 g/m2; owner-confirmed 2026-12-06"}
+          - {concept: lv_ef_percent, op: ">", value: 55, source: "ACDC organisers (read 2026-12-06): LVEF > 55 %; owner-confirmed 2026-12-06"}
+      ARV:
+        any:
+          - {concept: rv_edv_indexed_ml_m2, op: ">", value: 110, source: "ACDC organisers (read 2026-12-06): RV cavity volume > 110 mL/m2, read as the RV EDV index (one threshold; ACDC records no sex); owner-confirmed 2026-12-06"}
+          - {concept: rv_ef_percent, op: "<", value: 40, source: "ACDC organisers (read 2026-12-06): RVEF < 40 %; owner-confirmed 2026-12-06"}
+    omitted: "no wall-thickness criterion (owner-confirmed 2026-12-06): the published HCM criterion is segmental (several segments thicker than 15 mm in diastole), and B holds only the global mean end-diastolic wall thickness"
+    limits: "the proxy is not the organisers' diagnostic procedure: it omits regional wall motion (so MINF and DCM form one class), segmental wall thickness and the organisers' guidance for borderline cases"
+    decisions: {acdc_dev_oof: "recorded cross-fitted decisions (formal/d_model_crossfit_ACDC_dev.parquet)", acdc_test: "recorded decisions (inference/d_model_acdc_test.parquet)"}
+    not_computed: "M&Ms: no new computation; B29 (ejection-fraction categories on mms_external and mms2_external) is cited instead (BSA exists only for ACDC)"
+    partitions: [acdc_dev_oof, acdc_test]
+    outputs: [proxy_class_counts, proxy_crosstab, proxy_agreement]
+  B33:
+    title: refit variability of rho
+    answers: "owner decision B of 2026-12-06 (R2.5)"
+    fold_transitions: "(i) rho, rho_volumes and rho_EF of each of the five recorded outer-fold transitions (transitions/fold_models/transition_fold1-5.json, raw predictions) against the development-mean null of the lane, with the paired cluster bootstrap and the difference from the frozen final transition; per partition and family the minimum, maximum, mean and SD (ddof 1) of the five estimates"
+    nested_bootstrap: "(ii) statistics.b33_refit_bootstrap: per replicate one refit on a cluster-bootstrap draw of acdc_dev, evaluated on the full partition (refit-only) and on one independent cluster-bootstrap draw of the partition (nested, crossed); percentile intervals of each, beside the frozen estimate and its evaluation-only interval"
+    partitions: [acdc_test, mms_external, mms2_external]
+    outputs: [fold_rho_table, fold_rho_spread, refit_bootstrap_table, refit_replicates]
+  B34:
+    title: rule discovery and admission with the out-of-fold decisions as consequent
+    answers: "owner decision C of 2026-12-06 (R2.6)"
+    consequent: "the recorded cross-fitted decisions (formal/d_model_crossfit_ACDC_dev.parquet), which the predictor refitted without each outer fold must reproduce on every held-out fold, else the analysis refuses"
+    gate_consequent: "in gate fold f: held-out rows, the predictor refitted without fold f (as registered); training rows, out of fold within the training folds: for each training fold g, the predictor refitted on the training folds without g"
+    rule_layer: "rule_pipeline.fit_rulebook as registered for d_model: WEDD cuts supervised by the consequent, the cut-stability bootstrap (configs/bootstrap.yaml threshold_bootstrap), semantic eligibility, variable-precision discovery and the cross-fitted gate on the recorded nested inner out-of-fold substrate; configs/rule_policy.yaml unchanged"
+    reported: "the candidate ledger and the admitted rulebook, beside the registered d_model rulebook (cuts, eligible concepts, induced and admitted rules)"
+    partitions: []                              # acdc_dev only; no evaluated partition is read
+    outputs: [candidate_ledger, rejection_counts_by_reason, rule_comparison, cuts_comparison, eligibility_comparison]
+  B35:
+    title: leave-one-vendor-out transitions inside M&Ms-1
+    answers: "owner decision D of 2026-12-06 (R2.8)"
+    folds: "one fold per vendor of the non-critical-QC mms_external rows (four); fitted on the other vendors, evaluated on the held-out vendor"
+    estimators: "ridge_typed_formal57_lovo (the 57 descriptors) and ridge_typed_formal57_plus_geometry3_lovo (plus the three B12 geometry covariates from the staging manifest), each with fit_transition_v6 and statistics.b35_leave_one_vendor_out"
+    reference_arm: "the frozen bundle (recorded B-hat, development-mean null) on the same held-out rows, as context"
+    estimates: "per fold rho, rho_volumes and rho_EF of each arm with the paired cluster bootstrap and differences from ridge_typed_formal57_lovo; a held-out vendor with fewer than min_clusters clusters is not reported"
+    partitions: [mms_external]
+    outputs: [vendor_folds, lovo_rho_table, lovo_rho_targets]
+  B36:
+    title: planted-rule positive control of the rule layer
+    answers: "owner decision E of 2026-12-06 (R3.3)"
+    planted_label: PLANTED
+    background: "the registered consequent of the gate rows: the final d_model decision (formal/d_model_ACDC_dev.parquet)"
+    rules:                                      # literals [concept, direction]; low = at or below the threshold, high = at or above
+      P1: [[lv_ef_percent, low]]
+      P2: [[rv_edv_ml, high]]
+      P3: [[lv_edv_ml, high], [lv_ef_percent, low]]
+      P4: [[lv_myocardial_mass_ed_g, high], [global_wall_thickness_ed_mm, high]]
+    supports: [0.10, 0.20, 0.30]                # fraction of the gate rows covered by the planted rule
+    noise: [0.0, 0.10, 0.20]                    # flip fraction
+    replicates: {zero_noise: 1, nonzero_noise: 10}
+    seed: 20261207
+    quantile_step: 0.01
+    threshold_rule: "on the measured B (OBSERVED cells) of the gate rows: m = round half up of support x n; one literal: the threshold is the m-th value in the stated direction (low: m-th smallest; high: m-th largest); two literals: the smallest q on the grid 0.01, 0.02, ..., 1.00 for which the rows meeting both literals at their q-quantile (low: at or below the q quantile; high: at or above the 1 - q quantile; numpy linear) number at least m; a row with a missing planted concept is not planted"
+    noise_rule: "k = round half up of noise x n_planted; k planted rows take their background decision and k unplanted rows take PLANTED, both drawn without replacement with default_rng(SeedSequence(seed, spawn_key=(rule, support, noise indices)).spawn(replicates)[r]); the same draws serve both arms"
+    predictor: "deterministic: the planted labels are the decisions in every gate fold (decision_fn returns them)"
+    arms: {measured: "measured B as substrate in every fold (as the registered measured-B oracle rulebook, rulebook id measured_oracle)", reconstructed: "the recorded nested out-of-fold B-hat and the recorded nested inner out-of-fold substrate in the gate (as the registered d_model rulebook)"}
+    rule_layer: "rule_pipeline.fit_rulebook with the frozen configs/wedd.yaml, configs/rule_policy.yaml and threshold bootstrap: cuts, stability, eligibility, discovery, cross-fitted gate"
+    scoring: "an admitted rule with consequent PLANTED and the planted concept set recovers the planted rule; with consequent PLANTED and a concept set that overlaps it, partial; with consequent PLANTED and a disjoint concept set, a false admission; an admitted rule with another consequent is counted as a background admission; per scenario also the Jaccard index between the rows covered by the best admitted PLANTED rule (fit states) and the planted rows"
+    partitions: []                              # acdc_dev only; no evaluated partition is read
+    outputs: [planted_thresholds, scenario_table, recovery_summary]
+  B37:
+    title: uncertainty against large concept errors, by stratum
+    answers: "owner decision G of 2026-12-06 (R3.6a)"
+    signal: "uncertainty = 1 - maximum softmax probability of the audited predictor (the B17 code path)"
+    indicator: "any_large of B17 (a primary target error |B-hat - B| / s_j above the acdc_dev out-of-fold 90th percentile)"
+    reproduction: "the development thresholds and, per partition, the unstratified AUROC of uncertainty for any_large must reproduce postfreeze/B17 of v6-postfreeze-20261028-0201 (thresholds and AUROC within 1e-12; n, n_positive and n_negative equal), else the analysis refuses before any stratum"
+    strata:
+      decided_class: "the recorded d_model decision (inference/d_model_<partition>.parquet)"
+      size_tertile: "within each partition, tertiles of the size index = mean over statistics.volume_targets of (measured B - acdc_dev fit-row mean) / s_j on OBSERVED cells, at least three of five finite; cut points at the 1/3 and 2/3 quantiles (numpy linear) of the partition's finite indices; lower <= q1 < middle <= q2 < upper"
+    mechanism: "distance = root mean square over statistics.primary_targets of (measured B - acdc_dev fit-row mean) / s_j on OBSERVED cells, at least five of seven finite; the Spearman correlation of classifier confidence (maximum softmax probability) with distance and the AUROC of distance for any_large, each with a cluster-bootstrap interval"
+    partitions: [acdc_test, mms_external, mms2_external]
+    outputs: [stratum_auroc_table, mechanism_table, reproduction_table]

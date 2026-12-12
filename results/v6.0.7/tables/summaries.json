@@ -1,0 +1,101 @@
+{
+  "B38": {
+    "acdc_dev_geometry": {
+      "covariates_not_held": [],
+      "rows": "the acdc_dev fit rows (critical QC removed), as B12",
+      "source": "frozen semantics/B_ACDC.parquet and the ACDC staging manifest, hash-checked against build-semantics:ACDC",
+      "status": "EVALUATED"
+    },
+    "analysis": "B38",
+    "arms": [
+      "ridge_typed_formal57_lovo",
+      "ridge_typed_formal57_plus_geometry3_lovo",
+      "frozen_bundle"
+    ],
+    "decisions": [
+      "D60",
+      "D61",
+      "D62",
+      "D63"
+    ],
+    "definitions": {
+      "concentration": "(a) standardized error |B-hat - B| / s_j on the cells scored by rho_j, per case (each patient once); for a family, the mean of the case's standardized errors over the family's scored targets. Per target and family: the share of the summed error carried by the 1, 5 and 10 cases with the largest error; the mean, median and maximum error of model and null; rho as recomputed; and the median ratio 1 - median(model errors) / median(null errors) over the same cases (family: the mean over its targets with the estimability rule of rho)",
+      "extrapolation": "(c) range of an input: the minimum and maximum of its finite values on the training vendors' rows of the fold; per held-out case the number of the 57 descriptors and, separately, of the 3 geometry covariates outside that range (a non-finite value is not counted); per fold and group the median and maximum count, the proportion of cases with at least one (Wilson), and the at most five inputs with the largest proportion above zero (names, counts and proportions only; ties by descriptor order)",
+      "geometry": "(d) median, minimum and maximum of log voxel volume, log imaged volume and log slice count per vendor (all rows of mms_external with a vendor) and on the acdc_dev fit rows, computed as in B12 from the frozen B and the hash-checked staging manifest; a manifest that is not held is reported as not held, never derived from raw data",
+      "out_of_range": "(b) statistics.plausibility_bounds (D49), inclusive: per target and in any primary target the cases with a prediction outside them (the B31 counts, Wilson intervals); rho, rho_volumes and rho_EF with every prediction clipped to them (the B31 clipping), beside the unclipped values, with the paired cluster bootstrap and the difference clipped minus unclipped"
+    },
+    "included": [
+      "mms_external"
+    ],
+    "label": "EXPLORATORY_POST_HOC",
+    "n_without_vendor": 0,
+    "not_executed": {},
+    "reading": null,
+    "reproduction": {
+      "max_abs_difference": 0.0,
+      "n_values_compared": 516,
+      "reproduced": true,
+      "tolerance": 1e-12
+    },
+    "settings": {
+      "b35_leave_one_vendor_out": {
+        "group": "vendor",
+        "inner_fold_rule": "per fold, the clusters of the training vendors' rows sorted by the SHA-256 hex digest of salt + cluster_id (UTF-8; ties by cluster_id) and assigned to inner folds 1-5 round robin in that order; lambda per target by cross-validation over these folds",
+        "inner_fold_salt": "protocol-v6.0.6/B35",
+        "inner_folds": 5,
+        "min_clusters": 20,
+        "null": "per fold, the mean per target of the training vendors' rows; s_j their SD (ddof 1)"
+      },
+      "bootstrap": {
+        "interval": "percentile",
+        "level": 0.95,
+        "paired": true,
+        "replicates": 2000,
+        "seed": 20260928,
+        "unit": "cluster_id"
+      },
+      "concentration_top": [
+        1,
+        5,
+        10
+      ],
+      "min_cases_per_stratum": 20,
+      "plausibility_bounds": {
+        "lv_edv_ml": [
+          20.0,
+          600.0
+        ],
+        "lv_ef_percent": [
+          5.0,
+          90.0
+        ],
+        "lv_esv_ml": [
+          5.0,
+          500.0
+        ],
+        "lv_myocardial_mass_ed_g": [
+          20.0,
+          500.0
+        ],
+        "rv_edv_ml": [
+          20.0,
+          600.0
+        ],
+        "rv_ef_percent": [
+          5.0,
+          90.0
+        ],
+        "rv_esv_ml": [
+          5.0,
+          500.0
+        ]
+      },
+      "top_inputs": 5
+    },
+    "source": {
+      "analysis": "B35",
+      "fits": "none: the recorded B35 fold transitions and nulls",
+      "run_id": "v6-postfreeze-20261207-2231"
+    }
+  }
+}

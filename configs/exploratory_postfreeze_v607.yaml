@@ -1,0 +1,84 @@
+# Fifth post-freeze exploratory block B38 (protocol-v6.0.7 amendment; SPECIFICATION.md 6.0.7, Sections 0.9 and
+# 13.11; protocol/amendments.md, row of 7 December 2026). Owner decision RD-140 of 7 December 2026: one short
+# descriptive analysis that shows what drives the leave-one-vendor-out folds of B35 in run v6-postfreeze-20261207-2231,
+# in which the transitions fitted inside M&Ms-1 fail with vendor A (Siemens) held out, through the volumes and mass.
+# Declared post hoc: every partition except mms2_sealed was unblinded, and the B10-B37 results, among them the B35
+# folds of v6-postfreeze-20261207-2231, had been seen, when this file was written. Every output and provenance record
+# is labelled EXPLORATORY_POST_HOC; B38 has no reading and is reported whatever it shows. Point values, with Wilson
+# intervals for proportions and the paired cluster bootstrap of B35 for the clipped rho only; no p-values, no
+# significance language.
+# Separate lane file on purpose: the earlier lane files (exploratory.yaml, exploratory_postfreeze.yaml,
+# exploratory_postfreeze_v603.yaml, exploratory_postfreeze_v604.yaml, exploratory_postfreeze_v606.yaml) and every file
+# hashed by the frozen run stay unchanged. Code: src/tmmri/experiments/postfreeze/lane_v607.py and
+# b38_vendor_fold_diagnostics.py (added before the tag). CLI: run-postfreeze --analysis B38. Nothing in this block runs on
+# cohort data before the owner signs protocol-v6.0.7 on the commit that holds this file and the code.
+specification_version: "6.0.7"
+label: EXPLORATORY_POST_HOC
+
+source_runs:                                    # read-only; never written, never re-evaluated
+  frozen:
+    run_id: v6-replication-20261003-1241
+    root: artifacts/v6-replication-20261003-1241
+  postfreeze_v606:
+    run_id: v6-postfreeze-20261207-2231
+    root: artifacts/v6-postfreeze-20261207-2231
+    analyses: [B35]                             # the only analysis of that run B38 reads
+    used_by: "B38 (the recorded B35 fold transitions and nulls, vendor folds and rho values; reproduced before any diagnostic is computed)"
+  input_check: "every file read from a source run is verified against the SHA-256 recorded in its stage record, provenance record or release_manifest.json; the staging manifests against the inputs recorded by build-semantics:<DS>; any mismatch refuses the analysis"
+output:
+  run_id_template: v6-postfreeze-{YYYYMMDD}-{HHMM}   # a new run root; nothing is written into any source run
+  new_run_root: "D60: the run root of --run-id must not exist when B38 starts; B38 never writes into an existing run root"
+  per_analysis_dir: postfreeze/{B#}
+  repeat_policy: "a repeat needs a new run id and is reported as a repeat, never as a replacement (as D26)"
+  run_order: [B38]
+
+policy:
+  fit_partition: "none: B38 fits nothing; it reads the B35 fold transitions and nulls as recorded (D60)"
+  evaluated_partitions: [mms_external]          # by vendor, as B35
+  development_reference: "acdc_dev fit rows, for the geometry ranges of (d) only"
+  never: [acdc_test, mms2_external, mms2_sealed, mms_refit_eval]
+  no_tuning: "no threshold, grid value or selection uses an evaluated partition; every setting is fixed here (D61, D63) or inherited from B35"
+  reproduction: "D60: before any diagnostic, the fold counts must equal postfreeze/B35/vendor_folds, and per evaluated fold and arm the point estimates of rho, rho_volumes, rho_EF and rho_j recomputed from the recorded fold transitions and nulls must lie within statistics.reproduction_tolerance of postfreeze/B35/lovo_rho_table and lovo_rho_targets; after the bootstrap of (b) the unclipped interval bounds as well; otherwise B38 refuses and writes nothing"
+  qc: "rows and cells follow B35: critical-QC rows excluded; rows without a recorded vendor left out; only OBSERVED cells of B are scored; no value is imputed"
+  reconstructions: "the predictions of the recorded B35 fold transitions on the held-out vendor (raw, original units) and the recorded frozen-bundle reconstructions of the same rows"
+  identifiers: "no case or subject identifier and no per-case row leaves the new run root"
+  compute: "local CPU only; no network fit and no cloud processing; CPE-1 and CSE-1 unchanged"
+  reporting: "D62: B38 is reported whatever it shows; if it is not finished and checked by the cut-off it is reported as registered, not run; it runs once"
+  cut_off: "D62, as D57: 23:59 (UTC+2) on the seventh day after the tagger date of the signed tag protocol-v6.0.7; it becomes a fixed moment once the tag exists. The lane resolves it from the tag (cut_off_rule), refuses to start after it, and records the resolved moment and whether the provenance record was written before it"
+  cut_off_rule: {tag: protocol-v6.0.7, days_after_tagger_date: 7, time: "23:59", utc_offset: "+02:00"}   # the tagger date is read in UTC+2
+
+statistics:                                     # D63: bootstrap, families, stratum minimum and fold settings must equal the B35 provenance record
+  bootstrap: {replicates: 2000, seed: 20260928, level: 0.95, unit: cluster_id, interval: percentile, paired: true}
+  proportions: wilson                           # with numerator and denominator
+  min_cases_per_stratum: 20
+  primary_targets: [lv_edv_ml, lv_esv_ml, lv_ef_percent, rv_edv_ml, rv_esv_ml, rv_ef_percent, lv_myocardial_mass_ed_g]
+  ef_targets: [lv_ef_percent, rv_ef_percent]
+  volume_targets: [lv_edv_ml, lv_esv_ml, rv_edv_ml, rv_esv_ml, lv_myocardial_mass_ed_g]
+  b35_leave_one_vendor_out: {group: vendor, min_clusters: 20}
+  reproduction_tolerance: 1.0e-12               # absolute; counts must be equal
+  plausibility_bounds:                          # D49 (configs/exploratory_postfreeze_v604.yaml); inclusive
+    lv_edv_ml: [20, 600]
+    rv_edv_ml: [20, 600]
+    lv_esv_ml: [5, 500]
+    rv_esv_ml: [5, 500]
+    lv_ef_percent: [5, 90]
+    rv_ef_percent: [5, 90]
+    lv_myocardial_mass_ed_g: [20, 500]
+  concentration_top: [1, 5, 10]                 # (a) shares of the summed error carried by the k cases with the largest error
+  top_inputs: 5                                 # (c) inputs listed per fold and group
+
+estimators: []                                  # B38 fits nothing
+
+analyses:
+  B38:
+    title: what drives the leave-one-vendor-out folds of B35
+    answers: "owner decision RD-140 of 2026-12-07 (the B35 folds with vendor A held out)"
+    source: "postfreeze/B35 of v6-postfreeze-20261207-2231: postfreeze/B35/models/vendor_<v>/ (null.json and the two fold transitions), vendor_folds, lovo_rho_table, lovo_rho_targets and summary.json, each hash-checked against the B35 provenance record"
+    arms: [ridge_typed_formal57_lovo, ridge_typed_formal57_plus_geometry3_lovo, frozen_bundle]
+    rows: "as B35: per evaluated fold, the non-critical-QC mms_external rows of the held-out vendor; the null and s_j of the formal-57 and 57 + 3 arms are the training vendors' mean and SD of the fold, the frozen bundle has the development-mean null; s_j of every arm is the training vendors' SD (as B35)"
+    concentration: "(a) standardized error |B-hat - B| / s_j on the cells scored by rho_j, per case (each patient once); for a family, the mean of the case's standardized errors over the family's scored targets. Per target and family: the share of the summed error carried by the 1, 5 and 10 cases with the largest error; the mean, median and maximum error of model and null; rho as recomputed; and the median ratio 1 - median(model errors) / median(null errors) over the same cases (family: the mean over its targets with the estimability rule of rho)"
+    out_of_range: "(b) statistics.plausibility_bounds (D49), inclusive: per target and in any primary target the cases with a prediction outside them (the B31 counts, Wilson intervals); rho, rho_volumes and rho_EF with every prediction clipped to them (the B31 clipping), beside the unclipped values, with the paired cluster bootstrap and the difference clipped minus unclipped"
+    extrapolation: "(c) range of an input: the minimum and maximum of its finite values on the training vendors' rows of the fold; per held-out case the number of the 57 descriptors and, separately, of the 3 geometry covariates outside that range (a non-finite value is not counted); per fold and group the median and maximum count, the proportion of cases with at least one (Wilson), and the at most five inputs with the largest proportion above zero (names, counts and proportions only; ties by descriptor order)"
+    geometry: "(d) median, minimum and maximum of log voxel volume, log imaged volume and log slice count per vendor (all rows of mms_external with a vendor) and on the acdc_dev fit rows, computed as in B12 from the frozen B and the hash-checked staging manifest; a manifest that is not held is reported as not held, never derived from raw data"
+    partitions: [mms_external]
+    outputs: [reproduction_table, error_concentration, out_of_range_counts, clipped_rho_table, extrapolation_summary, extrapolation_inputs, geometry_by_vendor]

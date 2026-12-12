@@ -1131,6 +1131,8 @@ V601_L3_COMMANDS = ("fit-cart-surrogate", "evaluate-cart-surrogate", "run-explor
 # --- end lane L3 ---
 # protocol-v6.0.2: post-freeze exploratory block B10-B22 (configs/exploratory_postfreeze.yaml); dispatched by _run_v6.
 # protocol-v6.0.3: the same command runs the second block B23-B27 (configs/exploratory_postfreeze_v603.yaml).
+# protocol-v6.0.6: and the fourth block B32-B37 (configs/exploratory_postfreeze_v606.yaml).
+# protocol-v6.0.7: and the fifth block B38 (configs/exploratory_postfreeze_v607.yaml).
 V602_COMMANDS = ("run-postfreeze",)
 # Lane L57 (protocol-v6.0.1 items 11-14: F9b probes, alternative bundles, trust S1-S4, comparison tables); run by _run_v6.
 from .experiments.l57_cli import L57_COMMANDS, add_l57_parsers, run_l57_command  # noqa: E402
@@ -1198,13 +1200,16 @@ def _run_v6(args: argparse.Namespace) -> int:
         if command == "bench":
             return _run_bench(args)
         if command == "run-postfreeze":
-            # A new run root next to the frozen source run; nothing is written below a source run (SPECIFICATION.md 13.7-13.9).
+            # A new run root next to the frozen source run; nothing is written below a source run (SPECIFICATION.md 13.7-13.11).
             from .experiments.postfreeze.common import make_postfreeze_context, run_postfreeze
             from .experiments.postfreeze.lane_v603 import ANALYSES as V603_ANALYSES, make_v603_context
             from .experiments.postfreeze.lane_v604 import ANALYSES as V604_ANALYSES, make_v604_context
+            from .experiments.postfreeze.lane_v606 import ANALYSES as V606_ANALYSES, make_v606_context
+            from .experiments.postfreeze.lane_v607 import ANALYSES as V607_ANALYSES, make_v607_context
 
             sources = {k: _cli_path(v) for k, v in (("acdc", args.acdc_source), ("mms", args.mms_source), ("mms2", args.mms2_source)) if v}
-            make = (make_v604_context if args.analysis in V604_ANALYSES else make_v603_context if args.analysis in V603_ANALYSES
+            make = (make_v607_context if args.analysis in V607_ANALYSES else make_v606_context if args.analysis in V606_ANALYSES
+                    else make_v604_context if args.analysis in V604_ANALYSES else make_v603_context if args.analysis in V603_ANALYSES
                     else make_postfreeze_context)
             pctx = make(args.study, args.source_run, args.run_id, artifact_root=_cli_path(args.artifact_root) if args.artifact_root else None,
                         data_root=_cli_path(args.data_root) if args.data_root else None, n_jobs=args.n_jobs,
@@ -1493,11 +1498,12 @@ def _add_v6_parsers(sub: argparse._SubParsersAction) -> None:
     p.add_argument("--analysis", required=True, choices=["B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9"])
     _v6_common(p)
     # --- end lane L3 ---
-    p = sub.add_parser("run-postfreeze", help="post-freeze exploratory blocks B10-B22 (v6.0.2), B23-B27 (v6.0.3) and B28-B31 (v6.0.4) "
-                                              "(EXPLORATORY_POST_HOC; reads the frozen source run, for B23-B27 also v6-postfreeze-20261028-0201 "
-                                              "and for B28-B31 also v6-postfreeze-20261028-2135, and writes only the new run root "
-                                              "artifacts/v6-postfreeze-YYYYMMDD-HHMM)")
-    p.add_argument("--analysis", required=True, choices=[f"B{k}" for k in range(10, 32)])
+    p = sub.add_parser("run-postfreeze", help="post-freeze exploratory blocks B10-B22 (v6.0.2), B23-B27 (v6.0.3), B28-B31 (v6.0.4), "
+                                              "B32-B37 (v6.0.6) and B38 (v6.0.7) (EXPLORATORY_POST_HOC; reads the frozen source run, for "
+                                              "B23-B27 and B32-B37 also v6-postfreeze-20261028-0201, for B28-B31 also "
+                                              "v6-postfreeze-20261028-2135 and for B38 also v6-postfreeze-20261207-2231, and writes only "
+                                              "the new run root artifacts/v6-postfreeze-YYYYMMDD-HHMM)")
+    p.add_argument("--analysis", required=True, choices=[f"B{k}" for k in range(10, 39)])
     p.add_argument("--source-run", required=True, help="the frozen source run id (configs/exploratory_postfreeze.yaml source_run.run_id)")
     _v6_common(p)
 

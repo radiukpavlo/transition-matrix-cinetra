@@ -1,0 +1,7 @@
+partition,quantity,n,estimate,ci_lower,ci_upper,status,reason,n_positive,n_negative
+acdc_test,spearman_confidence_distance,50,0.5880912364945978,0.35307835007848404,0.7608471518345572,EVALUATED,,,
+acdc_test,auroc_distance_any_large,50,0.7916666666666666,0.6574512054037916,0.9074990981240979,EVALUATED,,18.0,32.0
+mms_external,spearman_confidence_distance,319,0.22818728928846038,0.1188237526420769,0.32947081768614056,EVALUATED,,,
+mms_external,auroc_distance_any_large,319,0.6044254658385093,0.5399260416346242,0.6668786287115588,EVALUATED,,207.0,112.0
+mms2_external,spearman_confidence_distance,180,0.4334928032758213,0.30496709253916265,0.5507233834661438,EVALUATED,,,
+mms2_external,auroc_distance_any_large,180,0.564875,0.47795735930735933,0.6514647496848263,EVALUATED,,80.0,100.0

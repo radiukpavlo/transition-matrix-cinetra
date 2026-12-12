@@ -1,0 +1,7 @@
+signature,consequent,length,in_registered_induced,in_registered_admitted,in_oof_induced,in_oof_admitted,oof_fit_antecedent_n_patients,oof_fit_joint_n_patients,oof_fit_confidence,oof_crossfit_matched_n_patients,oof_crossfit_wilson_lower
+lv_esv_ml=b2of3 AND rv_ef_percent=b0of3 -> DCM,DCM,2,True,False,False,False,,,,,
+rv_ef_percent=b0of3 AND lv_myocardial_mass_ed_g=b2of3 -> DCM,DCM,2,True,False,False,False,,,,,
+lv_esv_ml=b0of3 AND rv_ef_percent=b0of3 -> RV,RV,2,True,False,False,False,,,,,
+lv_esv_ml=b0of3 AND lv_myocardial_mass_ed_g=b2of3 -> HCM,HCM,2,True,False,False,False,,,,,
+lv_myocardial_mass_ed_g=b0of3 -> RV,RV,1,True,False,False,False,,,,,
+lv_esv_ml=b1of3 AND rv_ef_percent=b2of3 -> MINF,MINF,2,True,False,False,False,,,,,

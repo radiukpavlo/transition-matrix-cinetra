@@ -1,0 +1,4 @@
+partition,recomputed_auroc,recorded_auroc,recomputed_n,recorded_n,reproduced
+acdc_test,0.3402777777777778,0.3402777777777778,50,50,True
+mms_external,0.409635955831608,0.409635955831608,319,319,True
+mms2_external,0.377375,0.377375,180,180,True

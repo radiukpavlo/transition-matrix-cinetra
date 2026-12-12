@@ -1,0 +1,97 @@
+held_out_vendor,arm,n_cases,check,side,target,lower,upper,n_not_finite,n_below,n_above,proportion,proportion_k,proportion_n,proportion_ci_lower,proportion_ci_upper,proportion_half_up
+A,ridge_typed_formal57_lovo,94,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,13.0,0.13829787234042554,13,94,0.08263778119593643,0.22236031654688312,0.138
+A,ridge_typed_formal57_lovo,94,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,9.0,0.09574468085106383,9,94,0.05119196076308952,0.17204120730241473,0.096
+A,ridge_typed_formal57_lovo,94,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,8.0,0.0851063829787234,8,94,0.04375548837127667,0.15903644727489874,0.085
+A,ridge_typed_formal57_lovo,94,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,11.0,0.11702127659574468,11,94,0.06661362828276755,0.19750200462139433,0.117
+A,ridge_typed_formal57_lovo,94,outside_bounds,,lv_ef_percent,5.0,90.0,0,3.0,1.0,0.0425531914893617,4,94,0.016670548150042715,0.10435645781881736,0.043
+A,ridge_typed_formal57_lovo,94,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,ridge_typed_formal57_lovo,94,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,14.0,0.14893617021276595,14,94,0.0908404795865941,0.2345988505755543,0.149
+A,ridge_typed_formal57_lovo,94,outside_bounds,,any primary target,,,0,,,0.2872340425531915,27,94,0.20554361168210775,0.3856317399313156,0.287
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,2.0,0.02127659574468085,2,94,0.005854336239172753,0.07429020489102965,0.021
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,6.0,0.06382978723404255,6,94,0.029579735297574024,0.13232973550994373,0.064
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,3.0,0.031914893617021274,3,94,0.010912627468307706,0.08967314608122352,0.032
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,lv_ef_percent,5.0,90.0,0,3.0,1.0,0.0425531914893617,4,94,0.016670548150042715,0.10435645781881736,0.043
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,3.0,0.031914893617021274,3,94,0.010912627468307706,0.08967314608122352,0.032
+A,ridge_typed_formal57_plus_geometry3_lovo,94,outside_bounds,,any primary target,,,0,,,0.10638297872340426,10,94,0.058818890242999675,0.1848555102418334,0.106
+A,frozen_bundle,94,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,1.0,0.010638297872340425,1,94,0.0018803957480879353,0.05782291296278563,0.011
+A,frozen_bundle,94,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,frozen_bundle,94,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,2.0,0.02127659574468085,2,94,0.005854336239172753,0.07429020489102965,0.021
+A,frozen_bundle,94,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,frozen_bundle,94,outside_bounds,,lv_ef_percent,5.0,90.0,0,1.0,0.0,0.010638297872340425,1,94,0.0018803957480879353,0.05782291296278563,0.011
+A,frozen_bundle,94,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,94,0.0,0.03926207629154474,0.000
+A,frozen_bundle,94,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,1.0,0.010638297872340425,1,94,0.0018803957480879353,0.05782291296278563,0.011
+A,frozen_bundle,94,outside_bounds,,any primary target,,,0,,,0.02127659574468085,2,94,0.005854336239172753,0.07429020489102965,0.021
+B,ridge_typed_formal57_lovo,125,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_lovo,125,outside_bounds,,any primary target,,,0,,,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,ridge_typed_formal57_plus_geometry3_lovo,125,outside_bounds,,any primary target,,,0,,,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,125,0.0,0.029815393708326456,0.000
+B,frozen_bundle,125,outside_bounds,,any primary target,,,0,,,0.0,0,125,0.0,0.029815393708326456,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_lovo,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+C,frozen_bundle,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_lovo,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,ridge_typed_formal57_plus_geometry3_lovo,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,lv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,rv_edv_ml,20.0,600.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,lv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,rv_esv_ml,5.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,lv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,rv_ef_percent,5.0,90.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,lv_myocardial_mass_ed_g,20.0,500.0,0,0.0,0.0,0.0,0,50,0.0,0.07134759913335872,0.000
+D,frozen_bundle,50,outside_bounds,,any primary target,,,0,,,0.0,0,50,0.0,0.07134759913335872,0.000

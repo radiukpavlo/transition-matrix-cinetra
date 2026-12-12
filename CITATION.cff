@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, results or protocol, please cite it as below, and cite the article once it is published."
 title: "CINETRA: A Multi-Vendor Audit of Semantic Concept Transfer in Cardiac MRI (code, protocol and frozen results)"
 type: software
-version: v1.1.0
+version: v1.2.0
 doi: 10.5281/zenodo.23269591
 identifiers:
   - type: doi
