@@ -15,7 +15,7 @@ Code, registered protocol, frozen results and fitted bundles of a once-only, reg
   <a href="#licences"><img src="https://img.shields.io/badge/ACDC--derived-CC%20BY--NC--SA%204.0-orange" alt="ACDC-derived material CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/python-3.12-3776AB" alt="Python 3.12">
   <img src="https://img.shields.io/badge/environment-Docker-2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/manuscript-in%20preparation-yellow" alt="Manuscript in preparation">
+  <img src="https://img.shields.io/badge/manuscript-under%20review-yellow" alt="Manuscript submitted, under review">
 </p>
 
 **CINETRA** (cine semantic transition) audits what a frozen cardiac MRI classifier encodes, in the quantities a
@@ -25,7 +25,7 @@ must survive a cross-fitted gate before they may label a case; and every case re
 a label or a computational abstention. The audit was registered as a signed protocol, frozen, and evaluated once
 on three public cohorts, one of them held out and unread until the registration.
 
-> **Manuscript in preparation.** P. Radiuk, O. Barmak, L. Klymenko and I. Krak, *CINETRA: A Multi-Vendor Audit of
+> **Manuscript submitted, under review.** P. Radiuk, O. Barmak, L. Klymenko and I. Krak, *CINETRA: A Multi-Vendor Audit of
 > Semantic Concept Transfer in Cardiac MRI*. This repository is the study's public record. It is research
 > software, not a medical device, and must not be used for clinical decisions.
 
@@ -55,12 +55,14 @@ on three public cohorts, one of them held out and unread until the registration.
 | **Reproducible to the byte** | A full re-execution reproduced 242 of 252 outputs byte for byte (the other 10 differ only in run metadata), and the code here is byte-identical to the registered commits: every file unchanged since the run is proven against the commit that produced the results. |
 
 <p align="center">
-  <img src="figures/figure03_rho_forest.png" alt="Primary skill score by cohort with 95% intervals" width="49%">
+  <img src="figures/figure03_rho_baselines.png" alt="Skill score by cohort against the development mean and median, with 95% intervals" width="49%">
   <img src="figures/figure04_target_heatmap.png" alt="Per-concept skill score by cohort and vendor" width="49%">
 </p>
-<p align="center"><sub><b>Figure 3.</b> Skill score ρ by cohort (solid line: no gain over the development mean; dashed: the
-smallest effect of interest, 0.10). <b>Figure 4.</b> ρ per concept, cohort and vendor stratum: ejection fractions
-transfer, end-diastolic volumes do not.</sub></p>
+<p align="center"><sub><b>Figure 4.</b> Skill score ρ by cohort against the development mean (filled markers) and median
+(open markers), with 95% cluster-bootstrap intervals (solid line: no gain; dashed: the smallest effect of interest,
+0.10). <b>Figure 5.</b> ρ per concept, cohort and vendor stratum: ejection fractions transfer, end-diastolic volumes
+do not. Figure numbers are those of the article; [figures/LICENSE.md](figures/LICENSE.md) lists the file of each
+figure.</sub></p>
 
 ## How CINETRA works
 
@@ -85,12 +87,12 @@ SEMTRA audit sequence and the typed targets of CARDIA-X; the full specification 
 [SPECIFICATION.md](SPECIFICATION.md) (public edition of the registered protocol).
 
 <p align="center">
-  <img src="figures/figure02_worked_example_a.png" alt="Hypothetical worked example of one DCM case" width="100%">
-  <img src="figures/figure02_worked_example_b.png" alt="Hypothetical worked example of four further classes" width="100%">
+  <img src="figures/figure02_worked_example_a.png" alt="Recorded outputs of one ACDC test case of the DCM category" width="100%">
+  <img src="figures/figure02_worked_example_b.png" alt="Recorded outputs of four further ACDC test cases" width="100%">
 </p>
-<p align="center"><sub><b>Figure 2.</b> A <b>hypothetical illustration</b> of the pipeline on five ACDC test scans (not study
-output): one DCM case from its contours through <b>T</b> and the concept bins to an illustrative rulebook and its route,
-then HCM, MINF, NOR and ARV cases. Images: ACDC, CC BY-NC-SA 4.0.</sub></p>
+<p align="center"><sub><b>Figure 3.</b> Recorded outputs of five ACDC test cases, one per category: a DCM case, classified
+as MINF, with its concepts, bins, decision and routes (top), and four further cases (bottom); no rulebook emitted a
+label. The short-axis icons are generic schematics, not patient data.</sub></p>
 
 ## Study design
 
@@ -156,48 +158,56 @@ with the same weight as the passes.
 
 <p align="center">
   <img src="figures/figure07_rule_admission_a.png" alt="Rule funnel on the development set" width="32%">
-  <img src="figures/figure07_rule_admission_b.png" alt="Gate power through the full pipeline" width="32%">
-  <img src="figures/figure07_rule_admission_c.png" alt="Gate power of the gate arithmetic alone" width="32%">
+  <img src="figures/figure07_rule_admission_b.png" alt="Gate pass rate of planted rules through the full pipeline" width="32%">
+  <img src="figures/figure07_coverage_fidelity_mms2.png" alt="Coverage and fidelity of the rule systems on M&Ms-2" width="32%">
 </p>
-<p align="center"><sub><b>Figure 7.</b> Rule admission: the observed rule funnel on the development set (left) and the
-gate power for synthetic planted rules through the full pipeline (middle) and the gate arithmetic alone (right).</sub></p>
-
-<p align="center">
-  <img src="figures/figure05_representations_a.png" alt="Skill score by representation" width="32%">
-  <img src="figures/figure05_representations_b.png" alt="Accuracy by representation" width="32%">
-  <img src="figures/figure05_representations_c.png" alt="Macro AUROC by representation" width="32%">
-</p>
-<p align="center"><sub><b>Figure 5.</b> Three representations, the descriptors, D20 and F9, by cohort: ρ (left), accuracy
-(middle; chance 0.20) and macro AUROC (right).</sub></p>
+<p align="center"><sub><b>Figure 6.</b> Rule admission: the primary rule funnel on the development set (left), the gate
+pass rate of synthetic planted rules through the full pipeline (middle; exploratory) and coverage against fidelity
+on M&Ms-2 (right; exploratory).</sub></p>
 
 <p align="center">
   <img src="figures/figure06_harmonization_a.png" alt="Effect of label-free re-standardization" width="49%">
   <img src="figures/figure06_harmonization_b.png" alt="Effect of resampling to each vendor's spacing" width="49%">
 </p>
-<p align="center"><sub><b>Figure 6.</b> Mechanism tests of the external shift: label-free re-standardization (left) and
+<p align="center"><sub><b>Figure S5.</b> Mechanism tests of the external shift: label-free re-standardization (left) and
 resampling the ACDC test set to the spacing of each M&Ms-1 vendor (right).</sub></p>
 
 <details>
-<summary><b>Supplementary figures S1–S3</b></summary>
+<summary><b>Supplementary figures S1–S4 and two figures that are not in the article</b></summary>
+
+<p align="center"><img src="figures/figureS_timeline.png" alt="Protocol versions and cohort access on one time axis" width="100%"></p>
+<p align="center"><sub><b>Figure S1.</b> Protocol versions and cohort access on one time axis.</sub></p>
 
 <p align="center"><img src="figures/figureS1_cohort_flow.png" alt="Cohort flow" width="100%"></p>
-<p align="center"><sub><b>Figure S1.</b> Cohort flow from each public release to the analysis sets; band widths are
+<p align="center"><sub><b>Figure S2.</b> Cohort flow from each public release to the analysis sets; band widths are
 proportional to the number of cases.</sub></p>
+
+<p align="center"><img src="figures/figure07_rule_admission_c.png" alt="Gate pass rate of planted rules through the gate arithmetic alone" width="49%"></p>
+<p align="center"><sub><b>Figure S3.</b> Gate pass rate of synthetic planted rules through the gate arithmetic alone, by
+rule support.</sub></p>
 
 <p align="center">
   <img src="figures/figureS2_risk_coverage_a.png" alt="Risk-coverage, ACDC test" width="32%">
   <img src="figures/figureS2_risk_coverage_b.png" alt="Risk-coverage, M&Ms-1" width="32%">
   <img src="figures/figureS2_risk_coverage_c.png" alt="Risk-coverage, M&Ms-2" width="32%">
 </p>
-<p align="center"><sub><b>Figure S2.</b> Risk–coverage curves of the three predictors on the ACDC test set, M&Ms-1 and
+<p align="center"><sub><b>Figure S4.</b> Risk–coverage curves of the three predictors on the ACDC test set, M&Ms-1 and
 M&Ms-2, with pointwise Wilson bands.</sub></p>
+
+<p align="center">
+  <img src="figures/figure05_representations_a.png" alt="Skill score by representation" width="32%">
+  <img src="figures/figure05_representations_b.png" alt="Accuracy by representation" width="32%">
+  <img src="figures/figure05_representations_c.png" alt="Macro AUROC by representation" width="32%">
+</p>
+<p align="center"><sub><b>Not in the article.</b> Three representations, the descriptors, D20 and F9, by cohort: ρ (left),
+accuracy (middle; chance 0.20) and macro AUROC (right).</sub></p>
 
 <p align="center">
   <img src="figures/figureS3_data_efficiency_a.png" alt="Data efficiency, skill score" width="49%">
   <img src="figures/figureS3_data_efficiency_b.png" alt="Data efficiency, macro-F1" width="49%">
 </p>
-<p align="center"><sub><b>Figure S3.</b> Data efficiency on the ACDC development set: ρ (left) and macro-F1 (right) at
-50%, 75% and 100% of each fitting set.</sub></p>
+<p align="center"><sub><b>Not in the article.</b> Data efficiency on the ACDC development set: ρ (left) and macro-F1
+(right) at 50%, 75% and 100% of each fitting set.</sub></p>
 </details>
 
 ## Reproduce the study
@@ -253,9 +263,9 @@ pipeline.
 
 The study uses three public cine CMR datasets, which are **not** redistributed here; obtain them from their
 organizers: [ACDC](https://www.creatis.insa-lyon.fr/Challenge/acdc/) (CC BY-NC-SA 4.0),
-[M&Ms-1](https://www.ub.edu/mnms/) and [M&Ms-2](https://www.ub.edu/mnms-2/) (research use agreements). Apart from
-the end-diastolic and end-systolic frames and mask contours of five ACDC test cases in Figures 1 and 2, this
-repository contains no image or mask. It contains the run-time file manifests of the three releases (file names,
+[M&Ms-1](https://www.ub.edu/mnms/) and [M&Ms-2](https://www.ub.edu/mnms-2/) (research use agreements). This
+repository contains no image or mask of the datasets: the short-axis drawings in Figures 1 to 3 are schematic and
+show no patient data. It contains the run-time file manifests of the three releases (file names,
 sizes, SHA-256 digests and the study's own eligibility, duplicate and subset flags; no label, pathology or
 demographic value), so that anyone can check a downloaded copy with `tools/verify_data.py`.
 
@@ -264,8 +274,8 @@ demographic value), so that anyone can check a downloaded copy with `tools/verif
 | Material | Licence |
 |---|---|
 | Code (`src/`, `tests/`, `tools/`, `scripts/`, build files) | [MIT](LICENSE) |
-| Results, documentation, protocol text, dataset manifests, Figures 3–7 and S1–S3 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Material derived from ACDC: Figures 1 and 2 (scan crops), the values of the five worked-example cases (`b20_*` tables of the evidence packs), `bundles/` and the F9 weights | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), as the ACDC terms require |
+| Results, documentation, protocol text, dataset manifests and all figures (`figures/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Material derived from ACDC: the values of the five worked-example cases (`b20_*` tables of the evidence packs), `bundles/` and the F9 weights | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), as the ACDC terms require |
 
 The licence of every file is listed in `EXPORT_MANIFEST.json`. Dataset terms are set by their organizers and are not
 changed by anything here.
@@ -283,7 +293,7 @@ version, [10.5281/zenodo.23269592](https://doi.org/10.5281/zenodo.23269592) to v
   author    = {Radiuk, Pavlo and Barmak, Oleksander and Klymenko, Liliana and Krak, Iurii},
   title     = {{CINETRA}: A Multi-Vendor Audit of Semantic Concept Transfer in Cardiac MRI ({code, protocol and frozen results})},
   year      = {2026},
-  version   = {v1.2.0},
+  version   = {v1.2.1},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.23269591},
   url       = {https://github.com/radiukpavlo/transition-matrix-cinetra}
@@ -292,12 +302,13 @@ version, [10.5281/zenodo.23269592](https://doi.org/10.5281/zenodo.23269592) to v
 
 ## Use of generative AI
 
-Under the authors' direction, the large language model Claude Opus 5.5 (Anthropic) drafted the study protocol,
-wrote the code of all figures, and drew Figures 1, 2 and S1 through that code from a specification in which every
-label cites its source in the article. No image was generated or edited by a generative AI tool, and no reported
-number was computed by one: the scans are unmodified crops of ACDC test images, and every number is taken from the
-recorded outputs of the frozen pipeline and of the signed post-freeze analyses. The authors checked the numbers and citations against their sources and
-reviewed all code, text and figures.
+Under the authors' direction, the large language models Claude Opus 5.5 and Claude Fable 5.2 (Anthropic, San
+Francisco, CA, USA) drafted
+the study protocol, wrote the code of all figures, and drew Figures 1, 2, 3, S1 and S2 through that code from a
+specification in which every label cites its source in the article. No image was generated or edited by a
+generative AI tool, and no reported number was computed by one: every number is taken from the recorded outputs of
+the frozen pipeline and of the signed post-freeze analyses. The authors checked the numbers and citations against
+their sources and reviewed all code, text and figures.
 
 ## Acknowledgments
 
@@ -312,7 +323,7 @@ GPU training in this study.
 |---|---|---|
 | Pavlo Radiuk (corresponding) | Department of Computer Science, Khmelnytskyi National University, Ukraine | [0000-0003-3609-112X](https://orcid.org/0000-0003-3609-112X) |
 | Oleksander Barmak | Department of Computer Science, Khmelnytskyi National University, Ukraine | [0000-0003-0739-9678](https://orcid.org/0000-0003-0739-9678) |
-| Liliana Klymenko | Department of Family Medicine and Outpatient Care, Shupyk National Healthcare University of Ukraine | [0000-0001-6749-113X](https://orcid.org/0000-0001-6749-113X) |
+| Liliana Klymenko | Department of Therapy, Family Medicine, Hematology and Transfusiology, Shupyk National Healthcare University of Ukraine | [0000-0001-6749-113X](https://orcid.org/0000-0001-6749-113X) |
 | Iurii Krak | Taras Shevchenko National University of Kyiv; V.M. Glushkov Institute of Cybernetics, Ukraine | [0000-0002-8043-0785](https://orcid.org/0000-0002-8043-0785) |
 
 Questions and reports of problems are welcome as [GitHub issues](https://github.com/radiukpavlo/transition-matrix-cinetra/issues).
