@@ -6143,7 +6143,7 @@
   {
    "path": "figures/figure01_pipeline.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure01_pipeline.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure01_pipeline.pdf",
    "sha256": "6c18e01e7038570f4188b2e89c8d950ed47abea0e0547fd6ad6615c6b39efc00",
    "blob": "cf7d97e0de6c28fffa716daef2fbd7605a7e3295",
    "licence": "CC-BY-4.0"
@@ -6151,7 +6151,7 @@
   {
    "path": "figures/figure01_pipeline.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure01_pipeline.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure01_pipeline.png",
    "sha256": "0c4c29373b15a7a85748f6fa5497b506dd52ded5e2e63409c0262f5a6ad51bc1",
    "blob": "d29c788e8d43262e371af5c930abcf0e0da6b6c9",
    "licence": "CC-BY-4.0"
@@ -6159,7 +6159,7 @@
   {
    "path": "figures/figure02_worked_example_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure02_worked_example_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure02_worked_example_a.pdf",
    "sha256": "2abb6cae78e57e90d1618ad18e7c1e9257c10fcbf8e34d214f3a897451a9aa75",
    "blob": "43399bd7c2ed18e650d82147665b9c362fd27f1e",
    "licence": "CC-BY-4.0"
@@ -6167,7 +6167,7 @@
   {
    "path": "figures/figure02_worked_example_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure02_worked_example_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure02_worked_example_a.png",
    "sha256": "0dd00d0f30f744cd840cbcf6983cc0bd7bfa387f8f8d2f9f8b76e600899fc9f8",
    "blob": "baea07e2335e17af98c19a293ba9b1a51b4a7bf0",
    "licence": "CC-BY-4.0"
@@ -6175,7 +6175,7 @@
   {
    "path": "figures/figure02_worked_example_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure02_worked_example_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure02_worked_example_b.pdf",
    "sha256": "a4fbaae263c914725d6d461ab6b7d6bcf82299a34ac1f7381ff47472660219a3",
    "blob": "6bd047e528b31cf9d657eb290c86f841d4368474",
    "licence": "CC-BY-4.0"
@@ -6183,7 +6183,7 @@
   {
    "path": "figures/figure02_worked_example_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure02_worked_example_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure02_worked_example_b.png",
    "sha256": "26cb5df6a0b6cfeb8f662798ea78f68a7f2c72573670dce550575ae82991a45e",
    "blob": "30a48e89da1b2ca29da798881731a47b85eb8eb3",
    "licence": "CC-BY-4.0"
@@ -6191,7 +6191,7 @@
   {
    "path": "figures/figure03_rho_baselines.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure03_rho_baselines.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure03_rho_baselines.pdf",
    "sha256": "c64219d4a44b003e1314ede64e4105c059a199351f1547dbc76f3d645186dd99",
    "blob": "47e835f8ee8ad8f0ddc1f717e64c0a1236247022",
    "licence": "CC-BY-4.0"
@@ -6199,7 +6199,7 @@
   {
    "path": "figures/figure03_rho_baselines.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure03_rho_baselines.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure03_rho_baselines.png",
    "sha256": "bca984f26a170745c4b8c945b963376961364e9d4d552ec12ffe740c5d0d0710",
    "blob": "ffb7c14b9e027ba3b7447e1a6f9bbcc2e4e211e5",
    "licence": "CC-BY-4.0"
@@ -6207,7 +6207,7 @@
   {
    "path": "figures/figure03_rho_forest.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure03_rho_forest.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure03_rho_forest.pdf",
    "sha256": "a7492998520b20ec8f10c03f4bb8f9b8872522eebb4d4fa82dc027c895aa19cb",
    "blob": "db8d5dc6d5d4e6544def3f003c41926808969d25",
    "licence": "CC-BY-4.0"
@@ -6215,7 +6215,7 @@
   {
    "path": "figures/figure03_rho_forest.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure03_rho_forest.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure03_rho_forest.png",
    "sha256": "0ebe0c497fd682ba7f2f7a42bdf5fc3eb119e2035647333803af5f4cf4eccf81",
    "blob": "83cde0ccd71ef8498ee444ea2eff5f030a6dd48b",
    "licence": "CC-BY-4.0"
@@ -6223,7 +6223,7 @@
   {
    "path": "figures/figure04_representations_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_representations_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_representations_a.pdf",
    "sha256": "6660974ffac548299094b86e95cb2edfcf53fa86762e5352e8d7ff9d0d44d43c",
    "blob": "54a0fe65d8efe415d9e9e8d1c15b69da371e4cc6",
    "licence": "CC-BY-4.0"
@@ -6231,7 +6231,7 @@
   {
    "path": "figures/figure04_representations_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_representations_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_representations_a.png",
    "sha256": "bf2ac866a904630a41cdbc085b1dd33ccf5c07d9810bf732ce306f95cf9943d0",
    "blob": "30d9453f43903029fbfd6be603f84ceb1fae71e7",
    "licence": "CC-BY-4.0"
@@ -6239,7 +6239,7 @@
   {
    "path": "figures/figure04_representations_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_representations_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_representations_b.pdf",
    "sha256": "2ad3d05a6c9a6ef3cf7cd2627d76e39ee98921664b3ed8810396d00f067b6f4d",
    "blob": "34fb91c46755d624bbc757f98630f5569b88b006",
    "licence": "CC-BY-4.0"
@@ -6247,7 +6247,7 @@
   {
    "path": "figures/figure04_representations_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_representations_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_representations_b.png",
    "sha256": "1b2795397386a704cb271fe8b9ecba01f77363f2c5894874f27061f6bfb032a4",
    "blob": "3545b29de042fd0fb45dbd66f6779986e07a7f20",
    "licence": "CC-BY-4.0"
@@ -6255,7 +6255,7 @@
   {
    "path": "figures/figure04_target_heatmap.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_target_heatmap.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_target_heatmap.pdf",
    "sha256": "75dfe65bb3d3c0c18090b64d0af8b4b6635351f5d630250c98804d0ea2243317",
    "blob": "40d29effb5b6b7e028ba54c83bb137abcb5c9406",
    "licence": "CC-BY-4.0"
@@ -6263,7 +6263,7 @@
   {
    "path": "figures/figure04_target_heatmap.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure04_target_heatmap.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure04_target_heatmap.png",
    "sha256": "546751551ff64177cae83b9e58abe001ff35024dc0ae2e881d9690f47681c5bc",
    "blob": "a365cb61122c3423002de7bc220e6d95db4f345b",
    "licence": "CC-BY-4.0"
@@ -6271,7 +6271,7 @@
   {
    "path": "figures/figure05_representations_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_a.pdf",
    "sha256": "c0574e080a54f5fea5b55c7bfccb1ee409148aed9679c563f5f85185b8232346",
    "blob": "f8aa8218c6530850787c809f8522f97ed4a7995d",
    "licence": "CC-BY-4.0"
@@ -6279,7 +6279,7 @@
   {
    "path": "figures/figure05_representations_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_a.png",
    "sha256": "a93b3d8288d97834e8f6496c6a34c9c845daea7a050661d3eef08023a41d2b46",
    "blob": "41528cb43d3ac6a7be842fd68977a95df2ce32c8",
    "licence": "CC-BY-4.0"
@@ -6287,7 +6287,7 @@
   {
    "path": "figures/figure05_representations_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_b.pdf",
    "sha256": "0d6311a1ef508a50b8aadddd42da313d71f21935018821de42ab63b30fbeca2c",
    "blob": "4aad4ab61d845e0d13edf2db81b96b281d31fdf7",
    "licence": "CC-BY-4.0"
@@ -6295,7 +6295,7 @@
   {
    "path": "figures/figure05_representations_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_b.png",
    "sha256": "48932d8c559c5e077d1a3b740304eb8f3796f8266ef50644a7f721bd3322ea4b",
    "blob": "74a63f58f71e892280ff898fe21ff567d0788ee7",
    "licence": "CC-BY-4.0"
@@ -6303,7 +6303,7 @@
   {
    "path": "figures/figure05_representations_c.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_c.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_c.pdf",
    "sha256": "c4372607c7286f26155270d830816d63cb905cef143008788a8bca9d03707968",
    "blob": "937b82edbdcb1ebda488a326cddb885b88a31385",
    "licence": "CC-BY-4.0"
@@ -6311,7 +6311,7 @@
   {
    "path": "figures/figure05_representations_c.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure05_representations_c.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure05_representations_c.png",
    "sha256": "9ccc5d02e2e3780e7809a21892321b8e17d8e9a9c1701a61225c06c3fe17b8c9",
    "blob": "a488cb4492bafdf2888228faa9ef7676d706b96d",
    "licence": "CC-BY-4.0"
@@ -6319,7 +6319,7 @@
   {
    "path": "figures/figure06_harmonization_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure06_harmonization_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure06_harmonization_a.pdf",
    "sha256": "a01c91b781ffaea695521f1c4e98cc0143089661a76d746ad4f85d5fbd4330b7",
    "blob": "518879cbad392c84eab6a3e90ad6872c4deff550",
    "licence": "CC-BY-4.0"
@@ -6327,7 +6327,7 @@
   {
    "path": "figures/figure06_harmonization_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure06_harmonization_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure06_harmonization_a.png",
    "sha256": "3d7993d8a60b54d7322d12415ae0fc1bb97ca6afa46176099644dc62feb3c28a",
    "blob": "88bac8749a7bc184df0e24a5e5f80f65b6583f6b",
    "licence": "CC-BY-4.0"
@@ -6335,7 +6335,7 @@
   {
    "path": "figures/figure06_harmonization_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure06_harmonization_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure06_harmonization_b.pdf",
    "sha256": "4c5996a41a11cf899d8e28611b80c77a512ca10785cf6d118aa01a68ffa8a114",
    "blob": "dffa3a7cdb58576beb3c65f931f2d9b570be84dd",
    "licence": "CC-BY-4.0"
@@ -6343,7 +6343,7 @@
   {
    "path": "figures/figure06_harmonization_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure06_harmonization_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure06_harmonization_b.png",
    "sha256": "690b85baaa60375a29dd962def0be6726c2c2eba0b208d3518fba8198c58a7ea",
    "blob": "b25d515ad43e141a82f3f95c973edd18e23cde5a",
    "licence": "CC-BY-4.0"
@@ -6351,7 +6351,7 @@
   {
    "path": "figures/figure07_coverage_fidelity_mms2.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_coverage_fidelity_mms2.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_coverage_fidelity_mms2.pdf",
    "sha256": "bf2e155297ebb69712ad41c973f951e42c285270fd4482dfea7ce06c645439b1",
    "blob": "efeacb48bca0c61c6ae9a837039d4336d80a29a8",
    "licence": "CC-BY-4.0"
@@ -6359,7 +6359,7 @@
   {
    "path": "figures/figure07_coverage_fidelity_mms2.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_coverage_fidelity_mms2.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_coverage_fidelity_mms2.png",
    "sha256": "6177e0122b782e071c7363fce765291213664c420563744486c58f0cd877255a",
    "blob": "2f4a703f4ec76008ab87318c23f26fb18688b2d1",
    "licence": "CC-BY-4.0"
@@ -6367,7 +6367,7 @@
   {
    "path": "figures/figure07_rule_admission_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_a.pdf",
    "sha256": "eabf722db41d171512883a66bda482b3e0aa4fe3b8ff8fe252251b2012882436",
    "blob": "6abb7837645f04abd40e914bfe4e57a472c13827",
    "licence": "CC-BY-4.0"
@@ -6375,7 +6375,7 @@
   {
    "path": "figures/figure07_rule_admission_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_a.png",
    "sha256": "e9c6b13648ffbc4e7bdfc099b50b97ea2ee9d36045ec1a6e6265c9778dd61ce2",
    "blob": "65959bc277b08d00f1f1cad1d4371fa2713dc97d",
    "licence": "CC-BY-4.0"
@@ -6383,7 +6383,7 @@
   {
    "path": "figures/figure07_rule_admission_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_b.pdf",
    "sha256": "1b9f4228a69208820ce359fb52d6c2a96c04c0bb792e2e6c19b62fe3b567a0c0",
    "blob": "9d043176fb505d82acfc5aed778d2c877455d132",
    "licence": "CC-BY-4.0"
@@ -6391,7 +6391,7 @@
   {
    "path": "figures/figure07_rule_admission_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_b.png",
    "sha256": "0eeba746d0e6c1635fd3c3dfd881ca35da8446360b4f12d2cf6663c1da7d654c",
    "blob": "4776301a3ac73a9835fddd9db420620b5d02d9f6",
    "licence": "CC-BY-4.0"
@@ -6399,7 +6399,7 @@
   {
    "path": "figures/figure07_rule_admission_c.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_c.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_c.pdf",
    "sha256": "961daa7e21af1b6b3fa4372cebc87b902fe480e668ceed22ce29970cc65c11e9",
    "blob": "13d5b6366f4110828bc65b3755d05652f4bab739",
    "licence": "CC-BY-4.0"
@@ -6407,7 +6407,7 @@
   {
    "path": "figures/figure07_rule_admission_c.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure07_rule_admission_c.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure07_rule_admission_c.png",
    "sha256": "ee630b4430f07a46e561dcd066fb7b1d454403f7249c9d2482160956d8fce2ba",
    "blob": "d3d0892ab46d15fc908c20ab283a80250969dfb5",
    "licence": "CC-BY-4.0"
@@ -6415,7 +6415,7 @@
   {
    "path": "figures/figureS1_cohort_flow.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS1_cohort_flow.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS1_cohort_flow.pdf",
    "sha256": "1021fb0d417857c32f674978cad4045d159e31e312a43b3fd828a91fd5621e76",
    "blob": "72b9fbb2489508f11cb4056cad875e0ee4441ac3",
    "licence": "CC-BY-4.0"
@@ -6423,7 +6423,7 @@
   {
    "path": "figures/figureS1_cohort_flow.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS1_cohort_flow.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS1_cohort_flow.png",
    "sha256": "b2dcd389f83429cbe3bdfbd0ef655124a331294108a3338d82b3e88214dd9a9d",
    "blob": "a75cf82a709a596f8d84d62d1180a4d4f109c908",
    "licence": "CC-BY-4.0"
@@ -6431,7 +6431,7 @@
   {
    "path": "figures/figureS2_risk_coverage_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_a.pdf",
    "sha256": "6416cf9d613a2e54dd2172d915d26aebfe38fbeb65ab94a9d828786efdc334d0",
    "blob": "e8b587b2fe0b811521226cfb4519690da427445c",
    "licence": "CC-BY-4.0"
@@ -6439,7 +6439,7 @@
   {
    "path": "figures/figureS2_risk_coverage_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_a.png",
    "sha256": "967fcbd783c30781d96931bec1768a90ed58e361d570008fd8eaddda9e3c7239",
    "blob": "fddb5906a6e98bfd27db3228b5f9f79e7434058d",
    "licence": "CC-BY-4.0"
@@ -6447,7 +6447,7 @@
   {
    "path": "figures/figureS2_risk_coverage_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_b.pdf",
    "sha256": "7a072a7acb8e82c96db649684b043c2144de9e5f956ad1e600adc5d6f2d17bb7",
    "blob": "51c272c6788ba7e7469fcc93c47006c2bf5e0975",
    "licence": "CC-BY-4.0"
@@ -6455,7 +6455,7 @@
   {
    "path": "figures/figureS2_risk_coverage_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_b.png",
    "sha256": "c42c7271357ba0bf5c1521217c3950491c414c8000bb52ad2fb7de271a5b63ae",
    "blob": "febff292a380443642867aed2957f8038b7f1139",
    "licence": "CC-BY-4.0"
@@ -6463,7 +6463,7 @@
   {
    "path": "figures/figureS2_risk_coverage_c.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_c.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_c.pdf",
    "sha256": "c578629d78555eafaa83b6710c5cd7a658af86927f69620ffbeb8c2ac83bbd0e",
    "blob": "e6dd7a5c4fe8e71543f08534e1339f25e2c459ad",
    "licence": "CC-BY-4.0"
@@ -6471,7 +6471,7 @@
   {
    "path": "figures/figureS2_risk_coverage_c.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS2_risk_coverage_c.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS2_risk_coverage_c.png",
    "sha256": "ebf47904017b0f8fa91b35ce2421e32d9284e46318675d576427a4cee064fb90",
    "blob": "d7d77e8db6b47906b50e5d28fe9854609bf7bbae",
    "licence": "CC-BY-4.0"
@@ -6479,7 +6479,7 @@
   {
    "path": "figures/figureS3_data_efficiency_a.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS3_data_efficiency_a.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS3_data_efficiency_a.pdf",
    "sha256": "575d17c0b446d69876971056d311f4511b1952d617f025c1ff08b3ecedd0241b",
    "blob": "0cf6547cd5289e9bf0f8d97138471de7ca3961e5",
    "licence": "CC-BY-4.0"
@@ -6487,7 +6487,7 @@
   {
    "path": "figures/figureS3_data_efficiency_a.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS3_data_efficiency_a.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS3_data_efficiency_a.png",
    "sha256": "404378d5c19f64cba8da02ee9069b4d149c56c3c919ee78aecf342e430d60939",
    "blob": "ff6d2b35f327faa75e7c6d33c37de9b8c2e0eed0",
    "licence": "CC-BY-4.0"
@@ -6495,7 +6495,7 @@
   {
    "path": "figures/figureS3_data_efficiency_b.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS3_data_efficiency_b.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS3_data_efficiency_b.pdf",
    "sha256": "70e00201105622d626eabd0aa400f5724ea91ee74a048a39bde9c0eead91315f",
    "blob": "c26a123e5401f8506c0373e0254406ba26d47cef",
    "licence": "CC-BY-4.0"
@@ -6503,7 +6503,7 @@
   {
    "path": "figures/figureS3_data_efficiency_b.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS3_data_efficiency_b.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS3_data_efficiency_b.png",
    "sha256": "e98d2ceddcff72f76941db67dd9cceb43c91d70c427e8495ba0c2c3f9c3de562",
    "blob": "c609f1e017f69b58d055ef8edbe8e51ae9840c28",
    "licence": "CC-BY-4.0"
@@ -6511,7 +6511,7 @@
   {
    "path": "figures/figureS_timeline.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS_timeline.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS_timeline.pdf",
    "sha256": "037e034d374906eb5b74cfd1743366b1594c4bb2437655fb04b3c712c8d3277c",
    "blob": "3f3ec1a7842642247c4e38c3548256409f1ac3a5",
    "licence": "CC-BY-4.0"
@@ -6519,7 +6519,7 @@
   {
    "path": "figures/figureS_timeline.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figureS_timeline.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figureS_timeline.png",
    "sha256": "c92eaeeb6df4cf8f25f0b5a30a0fe12ae7c7cae2e2909282ad3f2cec7e7d251a",
    "blob": "464dbd0916dcc4cc81f2b8954e8ebe88b75bb295",
    "licence": "CC-BY-4.0"
@@ -6527,7 +6527,7 @@
   {
    "path": "figures/figure_coupling.pdf",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure_coupling.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure_coupling.pdf",
    "sha256": "ebb2e136d7b3e3d35f7db6891bf7066386f2795418e180fc6ab13a440ed0ef8f",
    "blob": "ba8fc016c380e2d6100a5dab192b0035ce6061ff",
    "licence": "CC-BY-4.0"
@@ -6535,7 +6535,7 @@
   {
    "path": "figures/figure_coupling.png",
    "kind": "figure",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/paper1/figure_coupling.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/paper1/figure_coupling.png",
    "sha256": "56a5ab7f92f4644f3b6553bfc875857296df4d49154982297650eda4c2b7a243",
    "blob": "9dcb39eb061659484379c9d7fb1f46f05162c707",
    "licence": "CC-BY-4.0"
@@ -6543,9 +6543,9 @@
   {
    "path": "results/v6.0.2/tables/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/README.md",
-   "sha256": "8c9cd63bb6b3be4f4989290a83562fa9b2a536eca43dd2ad1823865396ffb1e0",
-   "blob": "b8e43df4bb14e93411bd156bfaf8e860135e6a05",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/README.md",
+   "sha256": "7141e352044a86baae06f6ab84ceea4302d11247ce65f2fdf5225ec3306ef88d",
+   "blob": "938ec7cc0f6035894bec4c6c5ae0221797b235a1",
    "edits": {
     "links to unreleased documents": 3
    },
@@ -6555,9 +6555,9 @@
   {
    "path": "results/v6.0.2/tables/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/SHA256SUMS",
-   "sha256": "03f9a12faf0760e804c082cb0035c1f10f5d3986fd9a731d0106d31ee1d0681b",
-   "blob": "980e0ab4f9daef59e16823ffadb8a2aee2b710ad",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/SHA256SUMS",
+   "sha256": "b550f79314c72a772e1a382afb1cace0be493e69ce67722b31d74c1458bb3089",
+   "blob": "80d9b8f243e29e3002a365cc8d9b7f41c10ba078",
    "edits": {
     "digest of the README edition": 1
    },
@@ -6567,7 +6567,7 @@
   {
    "path": "results/v6.0.2/tables/b10_exactness_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b10_exactness_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b10_exactness_counts.csv",
    "sha256": "222b5d9c9aaf47280def8ca0b5d7f85b05cb2a995f1af65d8548a1d853bf678d",
    "blob": "e250e2192025455319b1addb2f1b71fe8d70dcd2",
    "licence": "CC-BY-4.0"
@@ -6575,7 +6575,7 @@
   {
    "path": "results/v6.0.2/tables/b10_paired_difference_vs_primary_ridge.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b10_paired_difference_vs_primary_ridge.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b10_paired_difference_vs_primary_ridge.csv",
    "sha256": "02bd904a163cf524d4c5c92c4fa202cacac6b8dd19f1047342646fda9882fd8d",
    "blob": "7ebefd33bb1da596a749a7a8d2444228abefd692",
    "licence": "CC-BY-4.0"
@@ -6583,7 +6583,7 @@
   {
    "path": "results/v6.0.2/tables/b10_per_target_mae_bias_loa.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b10_per_target_mae_bias_loa.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b10_per_target_mae_bias_loa.csv",
    "sha256": "2ed3f6b944933fe0abc2dff99d84301b8f66d1c0a6db31d0d7c7d24a899d758d",
    "blob": "e6a7fe755459c20adeac59d2f1d1984043670cc4",
    "licence": "CC-BY-4.0"
@@ -6591,7 +6591,7 @@
   {
    "path": "results/v6.0.2/tables/b10_rho_ef.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b10_rho_ef.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b10_rho_ef.csv",
    "sha256": "0f0b4be10ddecbee97732913e28a2c9376407138506ff4e04a872c7feb3fb3d6",
    "blob": "5f222ae7cf8c85acbb567fee0471708145a9e8ff",
    "licence": "CC-BY-4.0"
@@ -6599,7 +6599,7 @@
   {
    "path": "results/v6.0.2/tables/b11_paired_difference_vs_primary_ridge.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b11_paired_difference_vs_primary_ridge.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b11_paired_difference_vs_primary_ridge.csv",
    "sha256": "8d92fdbf25745a5d5b4840bc1bb5239af80040677bfc74ffcc06505ddd3e153b",
    "blob": "76ffa065f6403d6354289fcd1d66a5fa0abf39e4",
    "licence": "CC-BY-4.0"
@@ -6607,7 +6607,7 @@
   {
    "path": "results/v6.0.2/tables/b11_per_target_mae_bias_loa.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b11_per_target_mae_bias_loa.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b11_per_target_mae_bias_loa.csv",
    "sha256": "d6ffaa7f1b9af9a5a76537d2b55c661972847413cea705c5572f890ec797f5e3",
    "blob": "e908b8df005e6491d6ae3f3b2d9908d736437fcc",
    "licence": "CC-BY-4.0"
@@ -6615,7 +6615,7 @@
   {
    "path": "results/v6.0.2/tables/b11_rho.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b11_rho.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b11_rho.csv",
    "sha256": "0ae014110efa53e3f5e7e941bdb5abb5908a753df804451cc06f08f0b2c65a1e",
    "blob": "5ddb5dcc4dc2e2bc95657f7229274a76bd0cfc9f",
    "licence": "CC-BY-4.0"
@@ -6623,7 +6623,7 @@
   {
    "path": "results/v6.0.2/tables/b12_analytical_exactness.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b12_analytical_exactness.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b12_analytical_exactness.csv",
    "sha256": "187f2635fbabc8d48bfc06e2e5effde776a9243a2c78b0d80274ac01f88c1c4a",
    "blob": "c4af97b2444cfd1b132a4c4365dbbb15f753ecd1",
    "licence": "CC-BY-4.0"
@@ -6631,7 +6631,7 @@
   {
    "path": "results/v6.0.2/tables/b12_decomposition_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b12_decomposition_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b12_decomposition_table.csv",
    "sha256": "7d81922f2d4dbdb00323f41f45e80e8bacc7a46af62d5b70b9a360b09740fe32",
    "blob": "d0b922c9bd5092d248fb05e6715dda9168aa2675",
    "licence": "CC-BY-4.0"
@@ -6639,7 +6639,7 @@
   {
    "path": "results/v6.0.2/tables/b12_paired_differences.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b12_paired_differences.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b12_paired_differences.csv",
    "sha256": "f2cf2bb993ce5f31b04b63da75069e5de36de846a3bd44cfa6ffc03a28f4c47c",
    "blob": "87cb017a651bb4e96137f26efd3ebf506f2d29c5",
    "licence": "CC-BY-4.0"
@@ -6647,7 +6647,7 @@
   {
    "path": "results/v6.0.2/tables/b12_per_target_mae_bias_loa.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b12_per_target_mae_bias_loa.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b12_per_target_mae_bias_loa.csv",
    "sha256": "e57b74ddd6d0f8ac5973267383a2cd46738b60795b498eab2a5368cf3a1f5027",
    "blob": "7d035a7bb56a0579f60d825da12844703199ef4f",
    "licence": "CC-BY-4.0"
@@ -6655,7 +6655,7 @@
   {
    "path": "results/v6.0.2/tables/b12_rho.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b12_rho.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b12_rho.csv",
    "sha256": "e8f03ebd2421d20bc51e160871b9502f88b83a75be2923f1d514e8c17f34c0b3",
    "blob": "08a4b8220bd4eea2a176a75be6dd09581a349791",
    "licence": "CC-BY-4.0"
@@ -6663,7 +6663,7 @@
   {
    "path": "results/v6.0.2/tables/b13_paired_difference_median_minus_mean.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b13_paired_difference_median_minus_mean.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b13_paired_difference_median_minus_mean.csv",
    "sha256": "ede7a808ca50cc515fec3119f2a78bfc0db293c105edbd84d90891b16dd69f17",
    "blob": "30bd10a03214ab136c167d3e34fdf5ab18b2757d",
    "licence": "CC-BY-4.0"
@@ -6671,7 +6671,7 @@
   {
    "path": "results/v6.0.2/tables/b13_rho_j_median.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b13_rho_j_median.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b13_rho_j_median.csv",
    "sha256": "76749cffe5cc48072c9aadb3d25190b2cb19f3261e76518ddaaa0c1841f81a0a",
    "blob": "4788e1acb80c16e4aa33d199b663ff683e232b27",
    "licence": "CC-BY-4.0"
@@ -6679,7 +6679,7 @@
   {
    "path": "results/v6.0.2/tables/b13_rho_median.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b13_rho_median.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b13_rho_median.csv",
    "sha256": "6e55bf94bdf932fa4b4397a3f4daa4b89134e0586fba4625c4b79ed9a817eafd",
    "blob": "132761fcc971a04f7420e0414f2b533b68679928",
    "licence": "CC-BY-4.0"
@@ -6687,7 +6687,7 @@
   {
    "path": "results/v6.0.2/tables/b13_side_by_side_with_mean_null.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b13_side_by_side_with_mean_null.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b13_side_by_side_with_mean_null.csv",
    "sha256": "983047773d614c793ee78db96ffb6497a40bcca5e037492e00f0dbe04e2811c3",
    "blob": "918adaa9883cb1fee6f6a4a8e486ad158aa16b6a",
    "licence": "CC-BY-4.0"
@@ -6695,7 +6695,7 @@
   {
    "path": "results/v6.0.2/tables/b14_sweep_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b14_sweep_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b14_sweep_table.csv",
    "sha256": "82d17c37b17c624ecf82be6a42386fe0fd73b6d1321c86f2d311901a01887e79",
    "blob": "32a11d502467cc7c48c7dd9532e3ae577ea63bf8",
    "licence": "CC-BY-4.0"
@@ -6703,7 +6703,7 @@
   {
    "path": "results/v6.0.2/tables/b14_translation_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b14_translation_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b14_translation_table.csv",
    "sha256": "5384b9f9da90439e9328daca2667c7105da8b71662bdf1534e9b8b845e377ae7",
    "blob": "386a07c10f2d771d2a5ba41e35ad0e734ab4f461",
    "licence": "CC-BY-4.0"
@@ -6711,7 +6711,7 @@
   {
    "path": "results/v6.0.2/tables/b15_candidate_ledger.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b15_candidate_ledger.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b15_candidate_ledger.csv",
    "sha256": "ce23acc29cf2fc1c00c904a5de6afc04ddf2dc188a1dbd7887359f8d703aff6a",
    "blob": "86bbd06254d49ff5eb79150beeb1307329a9a1af",
    "licence": "CC-BY-4.0"
@@ -6719,7 +6719,7 @@
   {
    "path": "results/v6.0.2/tables/b15_concept_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b15_concept_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b15_concept_table.csv",
    "sha256": "4fb96c1ea54eb0916a14fc4ef5fe6fead240223853e950242beb87aeb2845f9f",
    "blob": "aeec20ff340120168c34aacfca89189b727b2646",
    "licence": "CC-BY-4.0"
@@ -6727,7 +6727,7 @@
   {
    "path": "results/v6.0.2/tables/b15_rejection_counts_by_reason.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b15_rejection_counts_by_reason.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b15_rejection_counts_by_reason.csv",
    "sha256": "437caaf779f6fda1d953bb95f25447fa8af6733f149f04cf8d2f46989d61cffa",
    "blob": "a4bf2acaaad88d410452e1a6f491767f7a4e334f",
    "licence": "CC-BY-4.0"
@@ -6735,7 +6735,7 @@
   {
    "path": "results/v6.0.2/tables/b16_coverage_fidelity_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b16_coverage_fidelity_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b16_coverage_fidelity_table.csv",
    "sha256": "f57603e244ca9175ad8183b59f83b10317468fb19c889033d07e30d93332cc8c",
    "blob": "4a1895a00f5fd04a2a3ac8c78ce37f3644564b5b",
    "licence": "CC-BY-4.0"
@@ -6743,7 +6743,7 @@
   {
    "path": "results/v6.0.2/tables/b16_figure_data.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b16_figure_data.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b16_figure_data.csv",
    "sha256": "803166a2809c703ee0303cf089cbe4c91d5950bf5e274d6638eebe6253ec1ffa",
    "blob": "2424a35ad8d05e6f891133cb91b966d83018de90",
    "licence": "CC-BY-4.0"
@@ -6751,7 +6751,7 @@
   {
    "path": "results/v6.0.2/tables/b17_binary_signal_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b17_binary_signal_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b17_binary_signal_table.csv",
    "sha256": "302cf3a69eb649dc14b3ce37bda9708a334039dfe54ac9fd87cba29340037959",
    "blob": "b6f05feab4116aae2aecdf735a9bcba881cc254a",
    "licence": "CC-BY-4.0"
@@ -6759,7 +6759,7 @@
   {
    "path": "results/v6.0.2/tables/b17_signal_auroc_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b17_signal_auroc_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b17_signal_auroc_table.csv",
    "sha256": "e19815c25e723621c6d32594b45d8fb90a2c3e97965981dd392e1718fa4c0cd7",
    "blob": "6d57cb68c09c261ef4aecd55c75f745e1af77c67",
    "licence": "CC-BY-4.0"
@@ -6767,7 +6767,7 @@
   {
    "path": "results/v6.0.2/tables/b17_symbol_error_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b17_symbol_error_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b17_symbol_error_table.csv",
    "sha256": "337bc19088f9999475c9e32ef76efc948ce6437ddc5550cb45c89419b641afb4",
    "blob": "f33bc3750ee7d0cf5a29f1ea7817a777e98bfa52",
    "licence": "CC-BY-4.0"
@@ -6775,7 +6775,7 @@
   {
    "path": "results/v6.0.2/tables/b18_decision_link_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b18_decision_link_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b18_decision_link_table.csv",
    "sha256": "9d7493ef7c7b563c985d3a140f0987939827ef145ae2bef198d058012f84094f",
    "blob": "a5a2d85ac70ae8bcce23d4bc3e2f26399f556f9c",
    "licence": "CC-BY-4.0"
@@ -6783,7 +6783,7 @@
   {
    "path": "results/v6.0.2/tables/b19_majority_class_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b19_majority_class_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b19_majority_class_table.csv",
    "sha256": "2ac03654c04765e6108fa6ae4cbd8e05f5bd5cbb119d2a93255a3b33b1172870",
    "blob": "29e0c68bbd381b84dce399af464ef3e0989817b4",
    "licence": "CC-BY-4.0"
@@ -6791,7 +6791,7 @@
   {
    "path": "results/v6.0.2/tables/b20_case_slots.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b20_case_slots.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b20_case_slots.csv",
    "sha256": "509b6f2b4a0eb4027b5ac8986ce5f001e0fdd2737dee0d602712272f0ed05fe1",
    "blob": "08e50d23f840f78a9ce76c8c4c0bd187c0acb603",
    "licence": "CC-BY-NC-SA-4.0"
@@ -6799,7 +6799,7 @@
   {
    "path": "results/v6.0.2/tables/b21_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_counts.csv",
    "sha256": "bc647e4cf7a5906218e15980d843639c2fb12e5fd50ed6660505d95e037a679b",
    "blob": "4784432733f717da6c95f049fc0b9394ed24e9da",
    "licence": "CC-BY-4.0"
@@ -6807,7 +6807,7 @@
   {
    "path": "results/v6.0.2/tables/b21_d20_replication_diagnostic.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_d20_replication_diagnostic.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_d20_replication_diagnostic.csv",
    "sha256": "0a2a332bd02e2a650bafc390613ade8d412b2716e3043f4082469492a77860ed",
    "blob": "048ba58eec638ee102ce13e764cff67d1bc797be",
    "licence": "CC-BY-4.0"
@@ -6815,7 +6815,7 @@
   {
    "path": "results/v6.0.2/tables/b21_predictor_confusion_matrix.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_predictor_confusion_matrix.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_predictor_confusion_matrix.csv",
    "sha256": "4ed7c3e60886c7efe36c1b43c7f9e93dc1e9c225285eb1e9ef34274b7f6dd75e",
    "blob": "0e377f1b0b19fd44ef41d4937690370558f51cd1",
    "licence": "CC-BY-4.0"
@@ -6823,7 +6823,7 @@
   {
    "path": "results/v6.0.2/tables/b21_predictor_metrics.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_predictor_metrics.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_predictor_metrics.csv",
    "sha256": "d8542826ca6d1a4db348559e8a0291c01ff4fcc34a757bc4d0ab24959c2dafa6",
    "blob": "010abf5795d43ba6807872cce26e2db8524f7215",
    "licence": "CC-BY-4.0"
@@ -6831,7 +6831,7 @@
   {
    "path": "results/v6.0.2/tables/b21_predictor_per_class_recall.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_predictor_per_class_recall.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_predictor_per_class_recall.csv",
    "sha256": "4d5b2e48201aee93df58b3977acd75fbb2d57d532bac53dd6c2a460d225c7c30",
    "blob": "ff2a24a73c9f69ed2afb31e7b5587c872596f281",
    "licence": "CC-BY-4.0"
@@ -6839,7 +6839,7 @@
   {
    "path": "results/v6.0.2/tables/b21_representations.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_representations.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_representations.csv",
    "sha256": "8363d4f178eabffadba48d3e4b731daaa0eb7203f9ecab67d30b30ab2b649d43",
    "blob": "02b32d862c8edbb4d4bd9804a829f3a8b048599b",
    "licence": "CC-BY-4.0"
@@ -6847,7 +6847,7 @@
   {
    "path": "results/v6.0.2/tables/b21_rho.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_rho.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_rho.csv",
    "sha256": "ab0e765575a83307d15ad2bda5643745a47ec1234e793d27350f9699b3923b39",
    "blob": "39a6473cfd76b5cfab3de986a58bbfec5ff82b44",
    "licence": "CC-BY-4.0"
@@ -6855,7 +6855,7 @@
   {
    "path": "results/v6.0.2/tables/b21_rho_paired_vs_primary_ridge.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b21_rho_paired_vs_primary_ridge.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b21_rho_paired_vs_primary_ridge.csv",
    "sha256": "5d82ab8989d2336f5b30da1a88a5fe4b580d1d5421b10fdbad41ac64e9e9cdde",
    "blob": "29b76f004c2a5f84a09fb6a03d1e9409db108978",
    "licence": "CC-BY-4.0"
@@ -6863,7 +6863,7 @@
   {
    "path": "results/v6.0.2/tables/b22_counts_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_counts_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_counts_per_seed.csv",
    "sha256": "e9d22a0645d440917f09af91512fcafcdcba304de33142519f3d53a25b7c1cb3",
    "blob": "45cf74c7ecf55f73bcb054a83f23a099cf47615d",
    "licence": "CC-BY-4.0"
@@ -6871,7 +6871,7 @@
   {
    "path": "results/v6.0.2/tables/b22_f9bm_probe_paired_vs_primary_ridge_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_f9bm_probe_paired_vs_primary_ridge_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_f9bm_probe_paired_vs_primary_ridge_per_seed.csv",
    "sha256": "278d9ab97dd40743924ed352412286a641f9e71728e2bd82bddfde29c5526f85",
    "blob": "f0ae7ce2312519a1c965d054e7f381e140ea8d10",
    "licence": "CC-BY-4.0"
@@ -6879,7 +6879,7 @@
   {
    "path": "results/v6.0.2/tables/b22_f9bm_probe_rho_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_f9bm_probe_rho_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_f9bm_probe_rho_per_seed.csv",
    "sha256": "4adeb28ccff0744133a4615a9bd0ac7af98970ea2e6fecac1643580fc5d37b5d",
    "blob": "eeab3d413cf868a6b3caf6b79348696486f56491",
    "licence": "CC-BY-4.0"
@@ -6887,7 +6887,7 @@
   {
    "path": "results/v6.0.2/tables/b22_f9m_confusion_matrix_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_f9m_confusion_matrix_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_f9m_confusion_matrix_per_seed.csv",
    "sha256": "fee5d66514f49a9fde09ebf4d7502f33d36f10b0446a1a032bc48be0d2d8f348",
    "blob": "2bdd3f89777f80cf9047a2fa4f3c3873b332daa4",
    "licence": "CC-BY-4.0"
@@ -6895,7 +6895,7 @@
   {
    "path": "results/v6.0.2/tables/b22_f9m_per_class_recall_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_f9m_per_class_recall_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_f9m_per_class_recall_per_seed.csv",
    "sha256": "b2fa3933f40780601fa8259b4c1707f9bca8700fca219a4e779fa3a490b1b6b2",
    "blob": "403f11f4486b46c11d262a9f95686a87bd6798ab",
    "licence": "CC-BY-4.0"
@@ -6903,7 +6903,7 @@
   {
    "path": "results/v6.0.2/tables/b22_f9m_predictor_metrics_per_seed.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_f9m_predictor_metrics_per_seed.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_f9m_predictor_metrics_per_seed.csv",
    "sha256": "019dd017b764982103d97472689b083515a51d31570290e8dc2b18e433ec949f",
    "blob": "33092cc066bc76999df3fce83065aa2370621f06",
    "licence": "CC-BY-4.0"
@@ -6911,7 +6911,7 @@
   {
    "path": "results/v6.0.2/tables/b22_fits.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_fits.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_fits.csv",
    "sha256": "2375f7ae4aaa9287090a44d222c4c60756efdfbd7c4c8d6d1e12e50ff6126e37",
    "blob": "52e80145b9881d55279b812115b6bafc92acf051",
    "licence": "CC-BY-4.0"
@@ -6919,7 +6919,7 @@
   {
    "path": "results/v6.0.2/tables/b22_inputs.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_inputs.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_inputs.csv",
    "sha256": "22dcc9252f14ef1314d86974bf186b42a477424d368b18a3b497950c33c2fa99",
    "blob": "3b4155e3d672623f65a42322a3002312a6afbff4",
    "licence": "CC-BY-4.0"
@@ -6927,7 +6927,7 @@
   {
    "path": "results/v6.0.2/tables/b22_seed_mean.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_seed_mean.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_seed_mean.csv",
    "sha256": "c1c2b548f7ed1a433ea79343609b858af732cbdb0cb00c345adcf8976e8de41d",
    "blob": "e8dd384f33da1024df2ec8c63c5b66f16f3530e8",
    "licence": "CC-BY-4.0"
@@ -6935,7 +6935,7 @@
   {
    "path": "results/v6.0.2/tables/b22_validity_gate.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/b22_validity_gate.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/b22_validity_gate.csv",
    "sha256": "344f77d4ec2427a8922ecd7c4694909fb86554f2319dc9fe1ecdb0e91db3188a",
    "blob": "a8824fe8c9c147e5497ef6905968cfa81d2e62d9",
    "licence": "CC-BY-4.0"
@@ -6943,7 +6943,7 @@
   {
    "path": "results/v6.0.2/tables/provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/provenance.json",
    "sha256": "aae42d17aecdaf95a3b9feb86bf99021e7abdde18b4f1e61fbc8c07b263d28e1",
    "blob": "7b6fc32d9726faf0c9af63ce71cdd57e878ab56d",
    "licence": "CC-BY-4.0"
@@ -6951,7 +6951,7 @@
   {
    "path": "results/v6.0.2/tables/summaries.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v602/summaries.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v602/summaries.json",
    "sha256": "eee41b885e94bd275fa1632136282b1eadc09e1697a0f05b1ba8380d1d48c805",
    "blob": "9e8271e0fcf94ee18bd988e80c4607e6ed0342fd",
    "licence": "CC-BY-4.0"
@@ -6959,9 +6959,9 @@
   {
    "path": "figures/v6.0.2/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/README.md",
-   "sha256": "2142dd3fb88d9c05a2464ca48cf98a453a93ec8071f735fe64eb3cc4fffde72d",
-   "blob": "e23f16b7b11601382b9680e9865bbf55c7ed0dd2",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/README.md",
+   "sha256": "66f376b40d6289ab95352a56c30181d0080227c19f26cc08d9c27a63054543c3",
+   "blob": "c51f868b3e5086e410adb5df1444c82c37436119",
    "edits": {
     "local paths": 1,
     "links pointed at their place in this release": 1,
@@ -6973,9 +6973,9 @@
   {
    "path": "figures/v6.0.2/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/SHA256SUMS",
-   "sha256": "f14ae992cf64c1530758c3bcd107c1bd0a13e315fe78194ca638909cbf761d16",
-   "blob": "f437c7313a33ef895776195a72d65d6e89f3934a",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/SHA256SUMS",
+   "sha256": "57f492fd180167f48f2098fef6a6afdef22f32ee384256a0e56c6d9581bfcd05",
+   "blob": "b0e91bc0de2a180fdcb31553ff3ce4d03322a4a7",
    "edits": {
     "digest of the README edition": 1
    },
@@ -6985,7 +6985,7 @@
   {
    "path": "figures/v6.0.2/figure03_median_baseline_b13.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure03_median_baseline_b13.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure03_median_baseline_b13.pdf",
    "sha256": "e0254d7bdb84b95ca259239e385bfc9f388e012269d525b23307f69a32ffecfb",
    "blob": "f5bb97e86b3c9fc49efa53ed8ba6f423bc57264b",
    "licence": "CC-BY-4.0"
@@ -6993,7 +6993,7 @@
   {
    "path": "figures/v6.0.2/figure03_median_baseline_b13.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure03_median_baseline_b13.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure03_median_baseline_b13.png",
    "sha256": "5deb44c09771c22b4512ace11f83f91994e79075ae53150ee11634f4da0c146d",
    "blob": "2df0fb72c19f4c3aa9bb8b7651eb15cb95081184",
    "licence": "CC-BY-4.0"
@@ -7001,7 +7001,7 @@
   {
    "path": "figures/v6.0.2/figure03_median_baseline_b13.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure03_median_baseline_b13.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure03_median_baseline_b13.provenance.json",
    "sha256": "ef513a3d4ae046f50c0a29b6506f77ae0b5ae7e55bf6fc91dc0514b6cb43b4c3",
    "blob": "fe0c6bc0d1890a64a5376992fa6c4362904958cb",
    "licence": "CC-BY-4.0"
@@ -7009,7 +7009,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_accuracy.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.pdf",
    "sha256": "2ad3d05a6c9a6ef3cf7cd2627d76e39ee98921664b3ed8810396d00f067b6f4d",
    "blob": "34fb91c46755d624bbc757f98630f5569b88b006",
    "licence": "CC-BY-4.0"
@@ -7017,7 +7017,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_accuracy.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.png",
    "sha256": "1b2795397386a704cb271fe8b9ecba01f77363f2c5894874f27061f6bfb032a4",
    "blob": "3545b29de042fd0fb45dbd66f6779986e07a7f20",
    "licence": "CC-BY-4.0"
@@ -7025,7 +7025,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_accuracy.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_accuracy.provenance.json",
    "sha256": "4c0ce18f33183a287ee40d70217da3813e3b1c1b9c2f686ea3b1afa2cb5c7444",
    "blob": "072c5abf3de46b4ef4306ff667c3c5bdec612de4",
    "licence": "CC-BY-4.0"
@@ -7033,7 +7033,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_f1.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.pdf",
    "sha256": "d4705f0e9527f743f0cad40270b4c508437976a3027110ccd293f3a50bed5732",
    "blob": "e5e7a12acd36d2e96932c3724255c0f3b183818e",
    "licence": "CC-BY-4.0"
@@ -7041,7 +7041,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_f1.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.png",
    "sha256": "7514a6830739b85e116abe67c253d1565f98653bcba9bdae87e4b9e863cd51b8",
    "blob": "880bd9668c379077501916b1ba8b95d3caffdfe7",
    "licence": "CC-BY-4.0"
@@ -7049,7 +7049,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_f1.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_f1.provenance.json",
    "sha256": "84df04e6c96559bf40996f20414f71b547b51af4186ae458224a14b521398418",
    "blob": "69b5d10435334b821ad2c1078f41be1f789498b2",
    "licence": "CC-BY-4.0"
@@ -7057,7 +7057,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_ovr_auroc.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.pdf",
    "sha256": "c6a27443ecc3c56d840311308c7344ab6040f28a191aaa6d4560401c9b78801c",
    "blob": "f6a51c791ddd8b8de3ee6673e00747236c72370a",
    "licence": "CC-BY-4.0"
@@ -7065,7 +7065,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_ovr_auroc.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.png",
    "sha256": "0058d6b3fff8def71172bfd5fc2c98ceb5899df7574dfaf9541a1e9ac9603697",
    "blob": "1cb85223532e567acd63902aa8d7e0288e0f5af5",
    "licence": "CC-BY-4.0"
@@ -7073,7 +7073,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_macro_ovr_auroc.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_macro_ovr_auroc.provenance.json",
    "sha256": "8f457ff24554279d967563885f40fc92ae42832ff0f5fd233b9ad3c5e9d43a41",
    "blob": "86153af362ac88df7718fee9b7d7a5a36a710ce8",
    "licence": "CC-BY-4.0"
@@ -7081,7 +7081,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_rho.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.pdf",
    "sha256": "6660974ffac548299094b86e95cb2edfcf53fa86762e5352e8d7ff9d0d44d43c",
    "blob": "54a0fe65d8efe415d9e9e8d1c15b69da371e4cc6",
    "licence": "CC-BY-4.0"
@@ -7089,7 +7089,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_rho.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.png",
    "sha256": "bf2ac866a904630a41cdbc085b1dd33ccf5c07d9810bf732ce306f95cf9943d0",
    "blob": "30d9453f43903029fbfd6be603f84ceb1fae71e7",
    "licence": "CC-BY-4.0"
@@ -7097,7 +7097,7 @@
   {
    "path": "figures/v6.0.2/figure05_matched_comparators_b21_b22_rho.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure05_matched_comparators_b21_b22_rho.provenance.json",
    "sha256": "1cbb172fb1f7e2c5b0a0a94e378f1caac2fa954bf0581e466979f035ff9b0d72",
    "blob": "07312103dd20e620e6e1dbffd6a22a1aa84c9a94",
    "licence": "CC-BY-4.0"
@@ -7105,7 +7105,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_dev_oof.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.pdf",
    "sha256": "03a7b04047851a5c5d80cc2cdce7ea46a8825c6838392614f60e93ae54f0f72d",
    "blob": "ddc40cffc4ea902101c578a2eb54ed563f757687",
    "licence": "CC-BY-4.0"
@@ -7113,7 +7113,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_dev_oof.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.png",
    "sha256": "d25f5a6f26ffa2fa4d13dd5e072df73d767e2377380ca4c7ef75525d9189cd4e",
    "blob": "413ed85fa852cd86f8b06ddd10fc932cf422ba96",
    "licence": "CC-BY-4.0"
@@ -7121,7 +7121,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_dev_oof.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_dev_oof.provenance.json",
    "sha256": "9a632593360163572403d4a28aa6d952f59897fea3ff0edc09c5a6186ed4b440",
    "blob": "9817730437456e056704f2cab55f5e46d7e308de",
    "licence": "CC-BY-4.0"
@@ -7129,7 +7129,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_test.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.pdf",
    "sha256": "1af77a05380aa611f30caf4730a8dcfa68388d05622792edca2cd8b78a7ae6b6",
    "blob": "26feeab3bec5ebe10205dc7708ceb60371bae61d",
    "licence": "CC-BY-4.0"
@@ -7137,7 +7137,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_test.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.png",
    "sha256": "822cf7f04b20f4a7b288323448b7d1869e55bdcc53320483bb1c2e9853baf830",
    "blob": "dc169d84472c5b5af346473c999bdd2af597f4fe",
    "licence": "CC-BY-4.0"
@@ -7145,7 +7145,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_acdc_test.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_acdc_test.provenance.json",
    "sha256": "fa6f160332f83bd9497cb97bdc079ef5e7cb94435a7396d10eccb555a66aed76",
    "blob": "9b691c7b662adf26a46f7d042da30db5cf1af334",
    "licence": "CC-BY-4.0"
@@ -7153,7 +7153,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms2_external.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.pdf",
    "sha256": "2671f1bd57bce1389b0ebd56b2c946254afb0b4ab5f4fa60fc97df8b7c3e8084",
    "blob": "0856d07cd77d4b7a5afbdc7eac17e93da85e4435",
    "licence": "CC-BY-4.0"
@@ -7161,7 +7161,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms2_external.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.png",
    "sha256": "21acad474edcc7d6c68d082acc86cc983271be1e34045a79c7418a391b896045",
    "blob": "f385d1f17ef40ed2a1f02599067b0ba6d6875c9d",
    "licence": "CC-BY-4.0"
@@ -7169,7 +7169,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms2_external.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms2_external.provenance.json",
    "sha256": "96b1d856b60ca6a3dc1a83b01863d1927f2cbf75576fdf87adabd7d0294e9f7a",
    "blob": "ce9ab0774f5f85d397bcba77e81b2bc6519ecedd",
    "licence": "CC-BY-4.0"
@@ -7177,7 +7177,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms_external.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.pdf",
    "sha256": "31e3d803a323c65b73ebadd37ed98598e173eee4a98a577eafd0e620496416fb",
    "blob": "3adad751d4bed35db0171eb1c40f1cf7cd0138c6",
    "licence": "CC-BY-4.0"
@@ -7185,7 +7185,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms_external.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.png",
    "sha256": "cb00454f31fe3b80ef93ea36bf880b4058a640c0ea64cb8820ddfd7e379198f9",
    "blob": "7b89390af4bde21ec312ac720b6a825aa90763ca",
    "licence": "CC-BY-4.0"
@@ -7193,7 +7193,7 @@
   {
    "path": "figures/v6.0.2/figure07c_coverage_fidelity_b16_mms_external.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figure07c_coverage_fidelity_b16_mms_external.provenance.json",
    "sha256": "e8315169f846064cde7697e268ab926dc6897f60d1205a39bc3981d27718f08f",
    "blob": "851a0fbf09d77e8f001ec430ad87f27892cda17a",
    "licence": "CC-BY-4.0"
@@ -7201,7 +7201,7 @@
   {
    "path": "figures/v6.0.2/figureS_decision_sweep_b14.pdf",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figureS_decision_sweep_b14.pdf",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figureS_decision_sweep_b14.pdf",
    "sha256": "c6e9dfc0c5f3b3440fc235f8736e55d39d796db7c0930de78586ab83c45242bf",
    "blob": "c0c61b4ffc5cb05a5d443c36ab84d3188f4e0565",
    "licence": "CC-BY-4.0"
@@ -7209,7 +7209,7 @@
   {
    "path": "figures/v6.0.2/figureS_decision_sweep_b14.png",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figureS_decision_sweep_b14.png",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figureS_decision_sweep_b14.png",
    "sha256": "caf86b1dbf261ce21a815c9ecf6018aacf44d70062221031ca9a79d083e51626",
    "blob": "80efbecd80846508f9160b3acf0e07504f7b364f",
    "licence": "CC-BY-4.0"
@@ -7217,7 +7217,7 @@
   {
    "path": "figures/v6.0.2/figureS_decision_sweep_b14.provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/figures/v602/figureS_decision_sweep_b14.provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/figures/v602/figureS_decision_sweep_b14.provenance.json",
    "sha256": "64331f8b20f7cd09e62f3acfe4b54aca01412082531b9c18a2bd5b5a9fb22017",
    "blob": "5dc92573c572ffae40dbcfc9937deac168e280b4",
    "licence": "CC-BY-4.0"
@@ -7225,9 +7225,9 @@
   {
    "path": "results/v6.0.3/tables/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/README.md",
-   "sha256": "a079fb87e9bd54a5cdddcb1adb5b0349de964bc867da14d661168e80abae079a",
-   "blob": "d85c5c00c29ec4ff5d8434bd6591b758fa599c9f",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/README.md",
+   "sha256": "5216bb0009c0ecdc15c10dda24ba32d559820a97e93d1189563779844264a3ac",
+   "blob": "56780d5fdf92219c7c1b24ae8cb49a7f1d8cbe55",
    "edits": {
     "links pointed at their place in this release": 1,
     "links to unreleased documents": 3
@@ -7238,9 +7238,9 @@
   {
    "path": "results/v6.0.3/tables/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/SHA256SUMS",
-   "sha256": "97dcd6cfef91f6018ff3b265902e85deacf0b4646b28f999f0ba6765ebff358e",
-   "blob": "fbb1bf03459d9232474400d85f8a8040166cc5d8",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/SHA256SUMS",
+   "sha256": "50db594a887184e0720a88ed42cd53eeb187b39b713b62a573f58e86e785a001",
+   "blob": "f4533904f75e3ddbfb8b3014d481ce96c8f45c0e",
    "edits": {
     "digest of the README edition": 1
    },
@@ -7250,7 +7250,7 @@
   {
    "path": "results/v6.0.3/tables/b23_b18_reproduction.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b23_b18_reproduction.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b23_b18_reproduction.csv",
    "sha256": "d22079bb3491f27bc097c48a53050e84edc68ac806f8f0d277896ca78339556a",
    "blob": "47db01fb1866a8f20eb2094b054f6c5314c186c0",
    "licence": "CC-BY-4.0"
@@ -7258,7 +7258,7 @@
   {
    "path": "results/v6.0.3/tables/b23_delta_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b23_delta_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b23_delta_table.csv",
    "sha256": "2a6bee349fcf4bc112827f87978c18effd256f97e8d2033e8a5b4264b252bb8e",
    "blob": "78fb3860c5ce97f64b5b40e5d17586b5ad8e3d3d",
    "licence": "CC-BY-4.0"
@@ -7266,7 +7266,7 @@
   {
    "path": "results/v6.0.3/tables/b23_null_distributions.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b23_null_distributions.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b23_null_distributions.csv",
    "sha256": "039a175048a63ccc06b43b4cf250937e1a9a60207b41667b6c5e4ac79df719b3",
    "blob": "669a17073bce4285b1da9404d148df1c29afbb13",
    "licence": "CC-BY-4.0"
@@ -7274,7 +7274,7 @@
   {
    "path": "results/v6.0.3/tables/b23_null_fidelity_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b23_null_fidelity_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b23_null_fidelity_table.csv",
    "sha256": "ca29a580752e5d3d9da4491ff260df588774bf99e8a9af5008ba564733af4996",
    "blob": "5f8026194ced9aad39b8453814710b99864e09cd",
    "licence": "CC-BY-4.0"
@@ -7282,7 +7282,7 @@
   {
    "path": "results/v6.0.3/tables/b23_reading.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b23_reading.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b23_reading.json",
    "sha256": "82174e678e429fda0c29b1fa87f8f352248a304fccc44e2e0406dd798c09394d",
    "blob": "c72fb70403fada39ebb3b49da20c282628f6c093",
    "licence": "CC-BY-4.0"
@@ -7290,7 +7290,7 @@
   {
    "path": "results/v6.0.3/tables/b24_candidate_ledger.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_candidate_ledger.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_candidate_ledger.csv",
    "sha256": "7adb8f4994e4fcb1e6212663b5ece95ee55d9f1be5c797200fb07f288330ec68",
    "blob": "532fd8be8b93e3d91bb2f7a55648f531184d5041",
    "licence": "CC-BY-4.0"
@@ -7298,7 +7298,7 @@
   {
    "path": "results/v6.0.3/tables/b24_concept_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_concept_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_concept_table.csv",
    "sha256": "92dd4165cdc700e7a77a2ad5604d8e08fc78b55e682ceae2c94e5dc6aac4b8e7",
    "blob": "1911788a1fba9775043ae0fa657b0534fa814f9d",
    "licence": "CC-BY-4.0"
@@ -7306,7 +7306,7 @@
   {
    "path": "results/v6.0.3/tables/b24_coverage_fidelity_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_coverage_fidelity_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_coverage_fidelity_table.csv",
    "sha256": "d7998e00ce2fc258062387c4fb7d79f0248b8ccb811bdf5bc191e6201f0f314e",
    "blob": "5959909c20cb0d832fc966069cfbe45f93fa58e3",
    "licence": "CC-BY-4.0"
@@ -7314,7 +7314,7 @@
   {
    "path": "results/v6.0.3/tables/b24_decision_link_nulls.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_decision_link_nulls.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_decision_link_nulls.csv",
    "sha256": "5d24b89e58da24905509676c85b2ff88f94a3f8223a16722faadf0b36ca86e52",
    "blob": "f09f38111f17b9a25b2918a1de1d47aa24dc9caf",
    "licence": "CC-BY-4.0"
@@ -7322,7 +7322,7 @@
   {
    "path": "results/v6.0.3/tables/b24_decision_link_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_decision_link_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_decision_link_table.csv",
    "sha256": "8a225ac012fbcfffedafef0b9bd0798768e0d1c497de7e934c97c4cb4f02dfde",
    "blob": "660e0f3f148bbede35ac3bcddb2ec74530fd7aa8",
    "licence": "CC-BY-4.0"
@@ -7330,7 +7330,7 @@
   {
    "path": "results/v6.0.3/tables/b24_rejection_counts_by_reason.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b24_rejection_counts_by_reason.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b24_rejection_counts_by_reason.csv",
    "sha256": "9e8e7aa3ea3e342d4db3598905bfdd1c8050afe0d8f5511df72e0d1c8316abb1",
    "blob": "abe2cc91d65ea2dd4868ee0b1955f94f7143a273",
    "licence": "CC-BY-4.0"
@@ -7338,7 +7338,7 @@
   {
    "path": "results/v6.0.3/tables/b25_admission_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_admission_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_admission_counts.csv",
    "sha256": "aa27c8d56db6312a5008883f9b8cd94dbd3b95951a9d3fcbeeecf77b38ec783a",
    "blob": "3a3c42b9c5635b8587eefdd26d1a90b1aa69bc89",
    "licence": "CC-BY-4.0"
@@ -7346,7 +7346,7 @@
   {
    "path": "results/v6.0.3/tables/b25_candidate_ledger.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_candidate_ledger.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_candidate_ledger.csv",
    "sha256": "e53ea20bb935057dc28e71bc96e8be00ac55ad01f09552fd47b12560d5e226d2",
    "blob": "0dde60190899fbc8f54adceb1c860d552e0bddf7",
    "licence": "CC-BY-4.0"
@@ -7354,7 +7354,7 @@
   {
    "path": "results/v6.0.3/tables/b25_coverage_fidelity_mms2.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_coverage_fidelity_mms2.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_coverage_fidelity_mms2.csv",
    "sha256": "f69c09639b26eafefd543ddf762b445feb9b1faf9169129dfe73153f59d9ab96",
    "blob": "3a20efba17c201497d6cb47056482d33948e3e1d",
    "licence": "CC-BY-4.0"
@@ -7362,7 +7362,7 @@
   {
    "path": "results/v6.0.3/tables/b25_gate.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_gate.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_gate.csv",
    "sha256": "65177e1ac762877a5ef33a0554dfc1eb14ee8f879eba69ebac331e80cb0eb8fc",
    "blob": "38834f4d50960c0e7bc3fa9620da5c7e6e92cd48",
    "licence": "CC-BY-4.0"
@@ -7370,7 +7370,7 @@
   {
    "path": "results/v6.0.3/tables/b25_rejection_counts_by_reason.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_rejection_counts_by_reason.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_rejection_counts_by_reason.csv",
    "sha256": "7a5dd5a786f099bf3cb95d259c0867edf3c49fef9a044a5a42f435a1650e92a8",
    "blob": "9970e0e278153bd44def80590e29d19c5758d0a5",
    "licence": "CC-BY-4.0"
@@ -7378,7 +7378,7 @@
   {
    "path": "results/v6.0.3/tables/b25_rule.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b25_rule.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b25_rule.csv",
    "sha256": "e20129e26f705733f327913521def44be75b77c5e42063568fe12ebbd5d5535a",
    "blob": "5d8f87937f0b3e760cf917b3350368dbe57b28c2",
    "licence": "CC-BY-4.0"
@@ -7386,7 +7386,7 @@
   {
    "path": "results/v6.0.3/tables/b26_geometry_check.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b26_geometry_check.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b26_geometry_check.csv",
    "sha256": "e4294089121ad05a1147fc1b89a3aca1abc1501a86882c8445d3399cab38b442",
    "blob": "a1ded9ed7430f375764666a3f60d769daf553dac",
    "licence": "CC-BY-4.0"
@@ -7394,7 +7394,7 @@
   {
    "path": "results/v6.0.3/tables/b26_outlier_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b26_outlier_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b26_outlier_counts.csv",
    "sha256": "0edd32814d6c676106bf6720da780a5be215942d0ab941ef88bce87c9622d708",
    "blob": "9cc13283f432c65310c17c9d3c9757dc414a8b1a",
    "licence": "CC-BY-4.0"
@@ -7402,7 +7402,7 @@
   {
    "path": "results/v6.0.3/tables/b26_outlier_description.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b26_outlier_description.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b26_outlier_description.csv",
    "sha256": "b712e3c1fd98a57e9bad60abe08ac81187aca8a26321e342f69cb109b6c88257",
    "blob": "f185b6fa4dbf43e106bb92ef92d363e425f26044",
    "licence": "CC-BY-4.0"
@@ -7410,7 +7410,7 @@
   {
    "path": "results/v6.0.3/tables/b26_robust_agreement_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b26_robust_agreement_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b26_robust_agreement_table.csv",
    "sha256": "879919c689524ec517f692e445a2c4f420e3b7d634dec7c8cdc4d058e4d313f0",
    "blob": "82b2eaaf380d002f90416279e9a512c1822f95d4",
    "licence": "CC-BY-4.0"
@@ -7418,7 +7418,7 @@
   {
    "path": "results/v6.0.3/tables/b27_b17_reread_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b27_b17_reread_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b27_b17_reread_table.csv",
    "sha256": "1f69ed57f48b97b8f696551309d84046e83793ed2fd4dcce6a8aee56792a48e1",
    "blob": "cd854f560eb7b4ac6df27ae2d8b7273b0f95aacf",
    "licence": "CC-BY-4.0"
@@ -7426,7 +7426,7 @@
   {
    "path": "results/v6.0.3/tables/b27_spread_auroc_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b27_spread_auroc_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b27_spread_auroc_table.csv",
    "sha256": "60eb834a4b79eadd85c5ac03342bf464f9d2fa2a6b5da41af9b5ba00dacb2052",
    "blob": "59a11d2fab0c01b9b8898f73593f4e5c166baf03",
    "licence": "CC-BY-4.0"
@@ -7434,7 +7434,7 @@
   {
    "path": "results/v6.0.3/tables/b27_spread_spearman_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/b27_spread_spearman_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/b27_spread_spearman_table.csv",
    "sha256": "fef57dd4aebff089c50dc98e346ee74464c2db5e0d81272f612499052f9e23b3",
    "blob": "8d56abf48ca0912f7dc5c0587af22d09f6733ef0",
    "licence": "CC-BY-4.0"
@@ -7442,7 +7442,7 @@
   {
    "path": "results/v6.0.3/tables/provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/provenance.json",
    "sha256": "dd6c67e03f5f72291b469fd4fb46ddfd066d4258f68c8f2cfaa6af5601054470",
    "blob": "566fcc0087a5af7dc4b409368e9f81dda4e184b5",
    "licence": "CC-BY-4.0"
@@ -7450,7 +7450,7 @@
   {
    "path": "results/v6.0.3/tables/summaries.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v603/summaries.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v603/summaries.json",
    "sha256": "643440a771bd74c966639764b21bb22132b8a9bb14019fdf8d2b37fef3a32ab4",
    "blob": "0ca512ccbfe340d3a44ca45cfa7a34185d482041",
    "licence": "CC-BY-4.0"
@@ -7458,9 +7458,9 @@
   {
    "path": "results/v6.0.4/tables/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/README.md",
-   "sha256": "d51fa206d7678671cc77c2d6147aa032e8093b9511ee25b096f1a6f48f1b7155",
-   "blob": "d7f07dd03e233423f38ee7321422dacdbda49a21",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/README.md",
+   "sha256": "59dd841fc2dd07e1de6dfe62ac4559bb5edc6fe679d47fd5430f821ad3de4994",
+   "blob": "196edab646764c7018cfd0f3103f82a7745f24df",
    "edits": {
     "links pointed at their place in this release": 2,
     "links to unreleased documents": 3
@@ -7471,9 +7471,9 @@
   {
    "path": "results/v6.0.4/tables/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/SHA256SUMS",
-   "sha256": "e2a8f7a45984b5d179df2eb4c777107ad9cd419a2ee907174680e3f577ca8246",
-   "blob": "c09e237dd2ce2e6b407065130da9fe7e62135867",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/SHA256SUMS",
+   "sha256": "57bcdc2423cf7ee465fdce6d0cb8eee283dac950ae497cf3a28bd9bff1094591",
+   "blob": "8d97e807d4a6cb8c97ff49f677ad3d56b289a4a4",
    "edits": {
     "digest of the README edition": 1
    },
@@ -7483,7 +7483,7 @@
   {
    "path": "results/v6.0.4/tables/b28_b23_reproduction.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b28_b23_reproduction.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b28_b23_reproduction.csv",
    "sha256": "a298604e4d39ae561c9720552fdd151f32fa7a259121d2fae48c6a8cad31993f",
    "blob": "4d721c6558e02c0668f7112b0141ecac12a0027c",
    "licence": "CC-BY-4.0"
@@ -7491,7 +7491,7 @@
   {
    "path": "results/v6.0.4/tables/b28_ceiling_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b28_ceiling_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b28_ceiling_table.csv",
    "sha256": "52de3b9d04a13664e556ced8cb780652fbd371b86ed4350a5b5c83e546f68d4d",
    "blob": "3527f72d0662abb3df52d1f3472b04e2bbb03760",
    "licence": "CC-BY-4.0"
@@ -7499,7 +7499,7 @@
   {
    "path": "results/v6.0.4/tables/b28_kappa_null_summary.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b28_kappa_null_summary.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b28_kappa_null_summary.csv",
    "sha256": "a4155fbfd3b0e2f57ffd18197a8a3d7f129609d1aee742eab1cb035f1ade84ff",
    "blob": "4e26438426ca2450481e71b3b484de63eabcaad9",
    "licence": "CC-BY-4.0"
@@ -7507,7 +7507,7 @@
   {
    "path": "results/v6.0.4/tables/b28_kappa_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b28_kappa_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b28_kappa_table.csv",
    "sha256": "323c129736d99345338fd39c7f92f458d07ef1a0d8e84732168dd6d12948449f",
    "blob": "03a86a3b90ac7b15766a561e9b6e38aa3213fc47",
    "licence": "CC-BY-4.0"
@@ -7515,7 +7515,7 @@
   {
    "path": "results/v6.0.4/tables/b28_majority_constant_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b28_majority_constant_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b28_majority_constant_table.csv",
    "sha256": "2ae137f14f472e6b8eebb8716da513e4d70a6fb130d064d39aea8c0686416301",
    "blob": "e8a2f2c91fd4a8bb939b30a9bdd52b7272f016f9",
    "licence": "CC-BY-4.0"
@@ -7523,7 +7523,7 @@
   {
    "path": "results/v6.0.4/tables/b29_ef_category_agreement.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b29_ef_category_agreement.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b29_ef_category_agreement.csv",
    "sha256": "2032a63f65292214d556b0df39ee1a7c5fcdd21501ac07bb5b419183aef2ea83",
    "blob": "680688fd45e1d7e222354b9e0845d7f26a6756d6",
    "licence": "CC-BY-4.0"
@@ -7531,7 +7531,7 @@
   {
    "path": "results/v6.0.4/tables/b29_ef_category_crosstab.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b29_ef_category_crosstab.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b29_ef_category_crosstab.csv",
    "sha256": "66fd7d9b98743bd6b4bdf7d1f078292917b748284126d9ce88390281d8fa0ba7",
    "blob": "52ece976021f14d1665a05f4539bca3f77cea5be",
    "licence": "CC-BY-4.0"
@@ -7539,7 +7539,7 @@
   {
    "path": "results/v6.0.4/tables/b30_b25_covered_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b30_b25_covered_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b30_b25_covered_table.csv",
    "sha256": "d8a381d67a0cf24f9aab4d8b0f03506b23689cb59acc6ed0bb347b7ca35f5d00",
    "blob": "8af2755127538fc5d8967d3d74fc3c7ae1d8d24d",
    "licence": "CC-BY-4.0"
@@ -7547,7 +7547,7 @@
   {
    "path": "results/v6.0.4/tables/b30_confusion_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b30_confusion_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b30_confusion_table.csv",
    "sha256": "99f5c1625a034483a456da672b79471bde3c9c74c8b8f3eac79786be444fdbd7",
    "blob": "51ea5926ae871bf661007084809c65be4b18d859",
    "licence": "CC-BY-4.0"
@@ -7555,7 +7555,7 @@
   {
    "path": "results/v6.0.4/tables/b30_mms2_category_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b30_mms2_category_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b30_mms2_category_table.csv",
    "sha256": "f06dd0391aa88796732be5d6937d7ef74fa1d5d3fd59a3d4eeca2d6a9247acbc",
    "blob": "99d0b957a474bb930b448b21264baed6e4275878",
    "licence": "CC-BY-4.0"
@@ -7563,7 +7563,7 @@
   {
    "path": "results/v6.0.4/tables/b30_recall_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b30_recall_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b30_recall_table.csv",
    "sha256": "2a70e62a4b7728108c985fca5c35640a18fd1d8061e3a2a3df25b446ade6605a",
    "blob": "a2740ec5fd7e9b5d0b5eda1ee357f430e8294f3a",
    "licence": "CC-BY-4.0"
@@ -7571,7 +7571,7 @@
   {
    "path": "results/v6.0.4/tables/b31_clipped_skill_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b31_clipped_skill_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b31_clipped_skill_table.csv",
    "sha256": "cbcce8d890c2bba6670c8b061d6648cf15accf98e84135562325285bb2059855",
    "blob": "e81cef072263f418a21086c011faccc247825817",
    "licence": "CC-BY-4.0"
@@ -7579,7 +7579,7 @@
   {
    "path": "results/v6.0.4/tables/b31_ef_difference_distribution.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b31_ef_difference_distribution.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b31_ef_difference_distribution.csv",
    "sha256": "f532705281d524cc3a9a23ae8594eb16a52a8e1b34dc9cf5cfd222fd328362bc",
    "blob": "1615de3b1cc71009d195eae012683996bfe082a4",
    "licence": "CC-BY-4.0"
@@ -7587,7 +7587,7 @@
   {
    "path": "results/v6.0.4/tables/b31_plausibility_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/b31_plausibility_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/b31_plausibility_counts.csv",
    "sha256": "cf9e8d4706cdd886209f18698bed102bf230457b8498fcecc130376a81237126",
    "blob": "e14e47ef5c57c21256b8aaeda4133ec76913924f",
    "licence": "CC-BY-4.0"
@@ -7595,7 +7595,7 @@
   {
    "path": "results/v6.0.4/tables/provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/provenance.json",
    "sha256": "e7e243943edfa3ac9d5ccc7ed042fb4967a28047d8ba91317c80385b3c69ec60",
    "blob": "4c869c3df0913d350336a706224da078b17ac016",
    "licence": "CC-BY-4.0"
@@ -7603,7 +7603,7 @@
   {
    "path": "results/v6.0.4/tables/summaries.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v604/summaries.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v604/summaries.json",
    "sha256": "a1c478f9e3b94f67830f1d7bc3dd2e7a9474f619580f80411613f9a5ecad0c50",
    "blob": "39422fb20d4b8495969215fd3de1c18629d2533f",
    "licence": "CC-BY-4.0"
@@ -7611,9 +7611,9 @@
   {
    "path": "results/v6.0.6/tables/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/README.md",
-   "sha256": "fd31e358380f9849ab183a726c9e09d68357b8e9188b4731659b93067f16165c",
-   "blob": "f51d64a137a026a67bde65a5f287b023053c9a06",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/README.md",
+   "sha256": "484fbc0bcb955ebab9af1555353e892f9d9440635f4a388ee8c869cfb02026fc",
+   "blob": "3594c6abfa6dd243f21840fa84c7b6fb8e0d1a6e",
    "edits": {
     "links pointed at their place in this release": 3,
     "links to unreleased documents": 3
@@ -7624,9 +7624,9 @@
   {
    "path": "results/v6.0.6/tables/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/SHA256SUMS",
-   "sha256": "d1a587a83f95b940ae1c253481ea85e2efbee13e71c4c0957d2e929a41743c77",
-   "blob": "5112e4a361667d8272c5c430b50b61b7fa25eff4",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/SHA256SUMS",
+   "sha256": "370f3999d2cc99db4c83e8fe68baf253d67da8f11e53d60b93b77c63b6ac46ec",
+   "blob": "fca9f8a60b5a4815bfbd2046e916b46d1ee9a8f2",
    "edits": {
     "digest of the README edition": 1
    },
@@ -7636,7 +7636,7 @@
   {
    "path": "results/v6.0.6/tables/b32_proxy_agreement.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b32_proxy_agreement.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b32_proxy_agreement.csv",
    "sha256": "84368dff0bdf9f7fadbf52f29f3a516d075cfd7b2b2f111a0c2853c8ae2206f3",
    "blob": "4a2442e246dae3780a310bdbf025d14ea95f5faa",
    "licence": "CC-BY-4.0"
@@ -7644,7 +7644,7 @@
   {
    "path": "results/v6.0.6/tables/b32_proxy_class_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b32_proxy_class_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b32_proxy_class_counts.csv",
    "sha256": "e7bf8f36bdb0a331d32caa370b0f9150c21ed3c347dfbecd3fadac6686019380",
    "blob": "2113e54b8103f3939eccb5f2557e5b136485d57b",
    "licence": "CC-BY-4.0"
@@ -7652,7 +7652,7 @@
   {
    "path": "results/v6.0.6/tables/b32_proxy_crosstab.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b32_proxy_crosstab.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b32_proxy_crosstab.csv",
    "sha256": "7894c0269f6e4174ee956ec8796a31aeb20fa9ff6520ec99dd5eb22a5248c508",
    "blob": "b3d698ad07f0c6f79d418fddc30d270d0d584892",
    "licence": "CC-BY-4.0"
@@ -7660,7 +7660,7 @@
   {
    "path": "results/v6.0.6/tables/b33_fold_rho_spread.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b33_fold_rho_spread.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b33_fold_rho_spread.csv",
    "sha256": "9ad12425ee44bc66fc5d38d6c6691149154a8db21a55349b17ee526c07397840",
    "blob": "fd81a7bc0313dcc2f52543e545f0246ac0efd975",
    "licence": "CC-BY-4.0"
@@ -7668,7 +7668,7 @@
   {
    "path": "results/v6.0.6/tables/b33_fold_rho_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b33_fold_rho_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b33_fold_rho_table.csv",
    "sha256": "40f03c4051f50f09f1daff9af3d51bc0211ac64fff6f171df9b6ee8c014d7f18",
    "blob": "26dfa788ba493c8b2e62a2a2d8014dfc6a42ff4a",
    "licence": "CC-BY-4.0"
@@ -7676,7 +7676,7 @@
   {
    "path": "results/v6.0.6/tables/b33_refit_bootstrap_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b33_refit_bootstrap_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b33_refit_bootstrap_table.csv",
    "sha256": "5dbc61a6b8a4ff3edecc3e472c1d6fb755b7eab378624d72f435c69999d3f2ff",
    "blob": "8d003613cbe2c6e1ac63816a6cb1aa403721855f",
    "licence": "CC-BY-4.0"
@@ -7684,7 +7684,7 @@
   {
    "path": "results/v6.0.6/tables/b33_refit_replicates.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b33_refit_replicates.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b33_refit_replicates.csv",
    "sha256": "4b0a7424b077a71e00bec1f11c240ef661991b1c7e7f1ce50338c9777c6c886a",
    "blob": "82a7f28315e2da08f84266234cb42c5feae77404",
    "licence": "CC-BY-4.0"
@@ -7692,7 +7692,7 @@
   {
    "path": "results/v6.0.6/tables/b34_candidate_ledger.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b34_candidate_ledger.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b34_candidate_ledger.csv",
    "sha256": "56923f31f5ba4a7b2464d0b13c3636876f56c4924921885e1c7e50a9b87d87b3",
    "blob": "529d28add37081c036cd34207fca5474ddff3736",
    "licence": "CC-BY-4.0"
@@ -7700,7 +7700,7 @@
   {
    "path": "results/v6.0.6/tables/b34_cuts_comparison.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b34_cuts_comparison.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b34_cuts_comparison.csv",
    "sha256": "4b1f379b9dcacca454c9a76cb67fbb4f0e26e80b4b51a5882fc9f20b221c53c4",
    "blob": "fc2f7ef7793ed9eedc8a5a0505682d99f54e11c8",
    "licence": "CC-BY-4.0"
@@ -7708,7 +7708,7 @@
   {
    "path": "results/v6.0.6/tables/b34_eligibility_comparison.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b34_eligibility_comparison.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b34_eligibility_comparison.csv",
    "sha256": "0e42fbfe22e9c63ebfe0172c6d52d9794415b5ade878618a9a799a7b581385bb",
    "blob": "ae63e05a385846f7506c26a7ca5de443c6f48265",
    "licence": "CC-BY-4.0"
@@ -7716,7 +7716,7 @@
   {
    "path": "results/v6.0.6/tables/b34_rejection_counts_by_reason.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b34_rejection_counts_by_reason.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b34_rejection_counts_by_reason.csv",
    "sha256": "59b82c88b79a6fbf3b539429504c8498091a282a17f44e93ea2f19b4908f98ae",
    "blob": "9c0ac1844847f907e87005387b7806694eee80f5",
    "licence": "CC-BY-4.0"
@@ -7724,7 +7724,7 @@
   {
    "path": "results/v6.0.6/tables/b34_rule_comparison.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b34_rule_comparison.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b34_rule_comparison.csv",
    "sha256": "20804797df9fa281eec38ef2db1311bcb6dbe9d85c0274a3d345060dd86f254b",
    "blob": "787ce28dd991d632426cfa381810b18a9d3d8fe7",
    "licence": "CC-BY-4.0"
@@ -7732,7 +7732,7 @@
   {
    "path": "results/v6.0.6/tables/b35_lovo_rho_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b35_lovo_rho_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b35_lovo_rho_table.csv",
    "sha256": "25ac2c7fbe83ae054ad1490f0f5c7c8529cd576fc61a46edbbdb364dd9a484dc",
    "blob": "d27a6348f617d0e0375f953c4a60e466679f2186",
    "licence": "CC-BY-4.0"
@@ -7740,7 +7740,7 @@
   {
    "path": "results/v6.0.6/tables/b35_lovo_rho_targets.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b35_lovo_rho_targets.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b35_lovo_rho_targets.csv",
    "sha256": "2912ed0763adf0847538c2d5b3aee1a83cd6d3083a1706705df1fe68afdb7fe1",
    "blob": "8accc9bb50290a700b3aac11383d513711da4e20",
    "licence": "CC-BY-4.0"
@@ -7748,7 +7748,7 @@
   {
    "path": "results/v6.0.6/tables/b35_vendor_folds.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b35_vendor_folds.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b35_vendor_folds.csv",
    "sha256": "6fe6af282afafc25c1b831f52ca027edd56d3cf196c01916fcbf2b6665d70d4b",
    "blob": "b736eb47228174aee787061bb8f83215a74d9e4f",
    "licence": "CC-BY-4.0"
@@ -7756,7 +7756,7 @@
   {
    "path": "results/v6.0.6/tables/b36_planted_thresholds.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b36_planted_thresholds.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b36_planted_thresholds.csv",
    "sha256": "b35999336f06a2e6d550cbf2a6333abaeeee25fc5eb3ac01e417561d98480582",
    "blob": "6a463ac5323895653d3c1502be9ba9235eec6615",
    "licence": "CC-BY-4.0"
@@ -7764,7 +7764,7 @@
   {
    "path": "results/v6.0.6/tables/b36_recovery_summary.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b36_recovery_summary.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b36_recovery_summary.csv",
    "sha256": "0eb55fa872a45e73ce131b3591243b4def9f508dadc88b4378c18fcfc56f3636",
    "blob": "f064fbbd13f2c257588e20b3475b159430fae5ad",
    "licence": "CC-BY-4.0"
@@ -7772,7 +7772,7 @@
   {
    "path": "results/v6.0.6/tables/b36_scenario_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b36_scenario_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b36_scenario_table.csv",
    "sha256": "93151b27ce96ad5a7f11414b9d8e022f01bdbdd88ff0390408a41f8ae9d39bb5",
    "blob": "5ae5ac697f4f3faa6177a08cf5316fe3668b115b",
    "licence": "CC-BY-4.0"
@@ -7780,7 +7780,7 @@
   {
    "path": "results/v6.0.6/tables/b37_mechanism_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b37_mechanism_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b37_mechanism_table.csv",
    "sha256": "f35429ea0e0d2dfe4f8c58d8a68866341067f824bd752fc869d19fd26416c5e9",
    "blob": "3b3d346ce5d86e0efb9bbdb866049c97ec11cf65",
    "licence": "CC-BY-4.0"
@@ -7788,7 +7788,7 @@
   {
    "path": "results/v6.0.6/tables/b37_reproduction_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b37_reproduction_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b37_reproduction_table.csv",
    "sha256": "4ed64f0ee7f4fcad79877bbd4f056327bdd70c301bb715c0705e274055163961",
    "blob": "67b5a113da9c77849c106988673f965a18e03d12",
    "licence": "CC-BY-4.0"
@@ -7796,7 +7796,7 @@
   {
    "path": "results/v6.0.6/tables/b37_stratum_auroc_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/b37_stratum_auroc_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/b37_stratum_auroc_table.csv",
    "sha256": "73dbc2fe8951525f28f734c55f5e12d84dbedf859d5bc01626334b5cf540a9b1",
    "blob": "1f754f1edb48259c010ec8dc6f45260de22374dc",
    "licence": "CC-BY-4.0"
@@ -7804,7 +7804,7 @@
   {
    "path": "results/v6.0.6/tables/provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/provenance.json",
    "sha256": "46e61b9c71ba0139605414fccc9aa54dff9facdcd3c6dd28d8bf4f6504579ea1",
    "blob": "5604682efdfdc2e87c979e8c0bdaa2dd0b6cc8be",
    "licence": "CC-BY-4.0"
@@ -7812,7 +7812,7 @@
   {
    "path": "results/v6.0.6/tables/summaries.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v606/summaries.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v606/summaries.json",
    "sha256": "6a0b3dbecbf4b581d002e73ecd019e086b8cb0169146904a4a5e0990ee0c2683",
    "blob": "ef7b8b6489a5a925dcef37457aba1c5ac8afbdbf",
    "licence": "CC-BY-4.0"
@@ -7820,9 +7820,9 @@
   {
    "path": "results/v6.0.7/tables/README.md",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/README.md",
-   "sha256": "7996b8bb441ba4d2a056041348338e064fe3808a5de72c3c3327ff6ba8aea898",
-   "blob": "154578892803e4466704c8628aca6c884f305a2b",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/README.md",
+   "sha256": "de11c8f53b22365a12e79dd7b8a91fdd4f709bf007d6221e603e0db5df942ee9",
+   "blob": "12693431ee2aca8ffad72f931beff73bedce1a40",
    "edits": {
     "links pointed at their place in this release": 4,
     "links to unreleased documents": 3
@@ -7833,9 +7833,9 @@
   {
    "path": "results/v6.0.7/tables/SHA256SUMS",
    "kind": "evidence-edition",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/SHA256SUMS",
-   "sha256": "284d86c371afa16011a85f5d625d2b2351701ae69a8d6c106d3595ae6b0fc65f",
-   "blob": "f33b2ec8789b3cccf14e65245ba7bacb2f259b43",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/SHA256SUMS",
+   "sha256": "d7aede330ad6ff90f61b32472255cf704c7867c0e38a214d1318522dd20cc8ba",
+   "blob": "a168305b03383e5fd396d90c9e685d1535859c6c",
    "edits": {
     "digest of the README edition": 1
    },
@@ -7845,7 +7845,7 @@
   {
    "path": "results/v6.0.7/tables/b38_clipped_rho_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_clipped_rho_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_clipped_rho_table.csv",
    "sha256": "16bb11f7aa89393250bab4937327bda06de1a407798043cc1875c4ac99044b74",
    "blob": "5955c39e50fba6c2b466522f6de5700748845e58",
    "licence": "CC-BY-4.0"
@@ -7853,7 +7853,7 @@
   {
    "path": "results/v6.0.7/tables/b38_error_concentration.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_error_concentration.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_error_concentration.csv",
    "sha256": "4ab9d5cca281bb5b3bf5efcf09c7bcc921b72af143f5a7e21685942f688c8869",
    "blob": "6e2961b7a8925f5228d387ae60a4e090c111aadd",
    "licence": "CC-BY-4.0"
@@ -7861,7 +7861,7 @@
   {
    "path": "results/v6.0.7/tables/b38_extrapolation_inputs.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_extrapolation_inputs.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_extrapolation_inputs.csv",
    "sha256": "33fae4666e48447db5b4ddcc7fdf2e4eca84a129de3257b1e14fa40669b6baea",
    "blob": "bbe1878dd09fd89e3422e6ee12ddcb09f063cb35",
    "licence": "CC-BY-4.0"
@@ -7869,7 +7869,7 @@
   {
    "path": "results/v6.0.7/tables/b38_extrapolation_summary.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_extrapolation_summary.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_extrapolation_summary.csv",
    "sha256": "6d9df9388e31186ed19b9070bc22b92afc317f340c7be4bf92803b055e723754",
    "blob": "d0330f0db1ad481785193c411b544908f9b2462a",
    "licence": "CC-BY-4.0"
@@ -7877,7 +7877,7 @@
   {
    "path": "results/v6.0.7/tables/b38_geometry_by_vendor.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_geometry_by_vendor.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_geometry_by_vendor.csv",
    "sha256": "fa6ebb924f959decab1357073f3707bc5eacfa3dbc3861a3e46648a64d572f08",
    "blob": "972884d78012a3226628ed296aa1716668faf132",
    "licence": "CC-BY-4.0"
@@ -7885,7 +7885,7 @@
   {
    "path": "results/v6.0.7/tables/b38_out_of_range_counts.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_out_of_range_counts.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_out_of_range_counts.csv",
    "sha256": "4d583b160992e1d2608b6d96856d5aa332652dac9a877d5caf0f8511d40598d4",
    "blob": "78ed00969aedb28b6415cef78631e1524f0936fd",
    "licence": "CC-BY-4.0"
@@ -7893,7 +7893,7 @@
   {
    "path": "results/v6.0.7/tables/b38_reproduction_table.csv",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/b38_reproduction_table.csv",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/b38_reproduction_table.csv",
    "sha256": "b0fc54cfc336c83ff8dde59043aff8345ce3d8bf0d8e262ad57ce2c5ad09f372",
    "blob": "c954af40246830f4baed77d7bf4058d9b206158d",
    "licence": "CC-BY-4.0"
@@ -7901,7 +7901,7 @@
   {
    "path": "results/v6.0.7/tables/provenance.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/provenance.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/provenance.json",
    "sha256": "25bb460af624637717d9d06a33366bc794ec5a66a6cee52d35f5e92618fea156",
    "blob": "0d653fbd93ffdb7107b35cbdcf3e6dc1e7f6e1d2",
    "licence": "CC-BY-4.0"
@@ -7909,7 +7909,7 @@
   {
    "path": "results/v6.0.7/tables/summaries.json",
    "kind": "evidence",
-   "source": "a2cf3810d981f830ed374926ad165382276baf09:manuscript/article/tables/v607/summaries.json",
+   "source": "058cf8a3025de16ab0801c4a682b23a1ab828923:manuscript/article/tables/v607/summaries.json",
    "sha256": "de68652ebecfdaaebb43e4fa9d51eb57634882c6446559858285ad024269ddc6",
    "blob": "5591b2db1fd8624e0198f0bf5fc32bcde4fd5b16",
    "licence": "CC-BY-4.0"
@@ -7950,8 +7950,8 @@
    "path": "CITATION.cff",
    "kind": "authored",
    "source": "scripts/release/public/CITATION.cff",
-   "sha256": "0092bb172ca8e530a5a8b8ff8cab5270097a734f5506bb248fa74092059f96fa",
-   "blob": "3677d6fb5d38dcdba239adb0c6063cd7304b39e9",
+   "sha256": "d3ac97f38daa1704662f18e71533887372c22acf3d02cea90eeb6b0946e07c2a",
+   "blob": "bf32c06d0a93ef6568b23df6d220db025572ea46",
    "licence": "MIT"
   },
   {
@@ -7990,8 +7990,8 @@
    "path": "README.md",
    "kind": "authored",
    "source": "scripts/release/public/README.md.tmpl",
-   "sha256": "71e79a477ddb76a6af0f93144f74b73f40a9db5c753a3e7a339ff0a4090f3271",
-   "blob": "5ba3172b21c73e697d1a4a7bb9ce1c569b3253c2",
+   "sha256": "14c582f2e3f21e89e41a51b5639d930e393230d3d27e959d9f2cb06bf9363d09",
+   "blob": "1f33f7e25e4f86030221d6c6eb6cfd3f0612e272",
    "licence": "CC-BY-4.0"
   },
   {

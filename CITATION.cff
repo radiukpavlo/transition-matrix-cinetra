@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25126488
     description: "Zenodo archive of v1.2.0"
+  - type: doi
+    value: 10.5281/zenodo.25398438
+    description: "Zenodo archive of v1.2.1"
 repository-code: "https://github.com/radiukpavlo/transition-matrix-cinetra"
 license: [MIT, CC-BY-4.0, CC-BY-NC-SA-4.0]
 abstract: >-

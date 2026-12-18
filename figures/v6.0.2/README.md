@@ -1,4 +1,4 @@
-> Public edition of `manuscript/article/figures/v602/README.md` of the authors' development repository (commit `a2cf3810d981`); operational details are replaced as listed in [EDITIONS.md](../../protocol/registration/EDITIONS.md).
+> Public edition of `manuscript/article/figures/v602/README.md` of the authors' development repository (commit `058cf8a3025d`); operational details are replaced as listed in [EDITIONS.md](../../protocol/registration/EDITIONS.md).
 
 # Evidence renders: post-freeze exploratory block B10–B22 (v6.0.2)
 
